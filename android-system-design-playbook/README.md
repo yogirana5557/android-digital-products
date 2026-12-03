@@ -10,7 +10,7 @@ This folder contains a syllabus checklist of all 12 architectural playbooks, alo
 
 The full Playbook is a premium, print-ready, ad-free PDF containing all 12 topics with vector sequence flowcharts, step-by-step data flows, comprehensive multi-file Kotlin blueprints (Hilt wring, Room entities, and unit testing scopes), and under-the-hood compilations of Gradle caching, SQLCipher page mapping, and TEE Keystore security.
 
-👉 **[Get Instant Access on Gumroad](https://yogirana.gumroad.com/l/nnxopw)** (₹599 / $24.99)
+👉 **[Get Instant Access on Gumroad](https://yogirana.gumroad.com/l/nnxopw)** ($19 Bundle)
 
 ---
 

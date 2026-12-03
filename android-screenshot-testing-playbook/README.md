@@ -86,7 +86,7 @@ class ExpandableCardTest {
 This guide is part of the **AndroidDev Suite** premium handbooks. If you want the complete, print-ready 12-page vector PDF guide (which covers Google Compose Preview Screenshot Testing, version collisions in Kotlin 2.x, and custom font rendering rules) and the ready-to-run Android Studio project with pre-configured gradle plugins and a GitHub Actions workflow, check out the package below:
 
 ### 🛍️ Get the Playbook & Starter Code:
-* **Tier 1: Playbook PDF Only** (₹199 / ~$2.49 USD) ➡️ **[Get PDF Playbook](https://yogirana.gumroad.com/l/screenshot-testing-playbook)**
-* **Tier 2: Premium Developer Bundle** (₹399 / ~$4.99 USD) ➡️ **[Get PDF + Android Studio Starter Project + CI Workflows](https://yogirana.gumroad.com/l/screenshot-testing-playbook)**
+* **Tier 1: Playbook PDF Only** ($5) ➡️ **[Get PDF Playbook](https://yogirana.gumroad.com/l/screenshot-testing-playbook)**
+* **Tier 2: Premium Developer Bundle** ($8) ➡️ **[Get PDF + Android Studio Starter Project + CI Workflows](https://yogirana.gumroad.com/l/screenshot-testing-playbook)**
 
 *The open-source code and sample recipes are free to browse on GitHub: [android-digital-products](https://github.com/yogirana5557/android-digital-products).*

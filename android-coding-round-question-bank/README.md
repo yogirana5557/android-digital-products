@@ -6,9 +6,9 @@ Most "Android interview prep" material is either generic trivia (lifecycle callb
 
 ---
 
-## 🛍️ Get the Full Question Bank (₹499)
+## 🛍️ Get the Full Question Bank ($7)
 If you find this checklist and sample helpful, you can purchase the complete compiled, ad-free PDF containing all 27 problems, worked Kotlin solutions, and follow-up questions:
-* [👉 **Buy the PDF on Gumroad (₹499)**](https://yogirana.gumroad.com/l/android-coding-round-question-bank) *(Includes print-ready PDF and lifetime updates)*
+* [👉 **Buy the PDF on Gumroad ($7)**](https://yogirana.gumroad.com/l/android-coding-round-question-bank) *(Includes print-ready PDF and lifetime updates)*
 
 ---
 
@@ -95,4 +95,4 @@ This is a strong-signal follow-up that separates candidates who know *what* debo
 
 ## 🧪 Get the Full Question Bank
 Access all **27 problems across 7 chapters** — arrays/strings, hashing & caching, tries & trees, concurrency & coroutines, sliding window & rate limiting, graphs & scheduling, and heaps & top-k — complete with Kotlin solutions, Big-O analysis, and realistic follow-up questions:
-* [👉 **Buy the PDF on Gumroad (₹499)**](https://yogirana.gumroad.com/l/android-coding-round-question-bank)
+* [👉 **Buy the PDF on Gumroad ($7)**](https://yogirana.gumroad.com/l/android-coding-round-question-bank)

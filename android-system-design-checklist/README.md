@@ -283,5 +283,5 @@ class TokenBucket(
 ## 📚 Level Up Your Development:
 If you are looking for complete, step-by-step implementations, architectural sequence diagrams, and pre-configured template zip files, check out our premium guides:
 
-* [👉 **Android System Design & Architecture Playbook (₹599)**](https://yogirana.gumroad.com/l/nnxopw) — 12 advanced architectural playbooks: interactive sequence flowcharts, Room entity/DAO bindings, Hilt modular wiring, database caching, and WorkManager sync configurations.
-* [👉 **Android Performance Optimization & Profiling Playbook (₹699)**](https://yogirana.gumroad.com/l/fgscvl) — Memory leaks analysis, object pools, JIT/AOT profiling, stability outputs, release baseline profiles, and Systrace analytics.
+* [👉 **The Ultimate Android System Design & Tech Lead Bundle ($19)**](https://yogirana.gumroad.com/l/nnxopw) — 12 advanced architectural playbooks: interactive sequence flowcharts, Room entity/DAO bindings, Hilt modular wiring, database caching, and WorkManager sync configurations.
+* [👉 **Android Performance Optimization & Profiling Playbook ($9)**](https://yogirana.gumroad.com/l/fgscvl) — Memory leaks analysis, object pools, JIT/AOT profiling, stability outputs, release baseline profiles, and Systrace analytics.

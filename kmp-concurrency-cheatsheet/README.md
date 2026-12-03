@@ -159,5 +159,5 @@ watchJob = FlowObserver(flow: usersFlow).watch { users in
 ## 📚 Level Up Your Development:
 If you are looking for complete, step-by-step implementations, architectural sequence diagrams, and pre-configured template zip files, check out our premium guides:
 
-* [👉 **Kotlin Multiplatform & Compose Cookbook (₹199 / ₹299)**](https://yogirana.gumroad.com/l/oeiqh) — 10 advanced recipes including Room database persistence, Voyager stack navigation, settings caching, and Xcode integration.
-* [👉 **Modern Kotlin & Concurrency: Ultimate Prep (₹2,499)**](https://yogirana.gumroad.com/l/czrmy) — 55 senior-level questions, JVM bytecode transformations, structured concurrency exception trees, and scheduler tests.
+* [👉 **Kotlin Multiplatform & Compose Cookbook ($5 / $7)**](https://yogirana.gumroad.com/l/oeiqh) — 10 advanced recipes including Room database persistence, Voyager stack navigation, settings caching, and Xcode integration.
+* [👉 **Modern Kotlin & Concurrency: Ultimate Prep ($12)**](https://yogirana.gumroad.com/l/czrmy) — 55 senior-level questions, JVM bytecode transformations, structured concurrency exception trees, and scheduler tests.

@@ -6,12 +6,12 @@ This handbook is designed for senior and lead Android software engineers seeking
 
 ---
 
-## 🛍️ Get the Full Playbook (₹199 / ₹299)
+## 🛍️ Get the Full Playbook ($5 / $7)
 
 Get the complete compiled, ad-free PDF eBook containing all 10 recipes, under-the-hood explanations, and the pre-configured starter project template code zip:
-* [👉 **Buy the Cookbook on Gumroad (₹199 / ₹299)**](https://yogirana.gumroad.com/l/oeiqh)
-  - **Standard Edition (₹199)**: Includes print-ready 38-Page Master Playbook + 10 individual topic handbooks.
-  - **Premium Edition (₹299)**: Includes all PDFs + the complete, pre-configured KMP Starter Project code zip.
+* [👉 **Buy the Cookbook on Gumroad ($5 / $7)**](https://yogirana.gumroad.com/l/oeiqh)
+  - **Standard Edition ($5)**: Includes print-ready 38-Page Master Playbook + 10 individual topic handbooks.
+  - **Premium Edition ($7)**: Includes all PDFs + the complete, pre-configured KMP Starter Project code zip.
 
 ---
 

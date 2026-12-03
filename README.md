@@ -21,6 +21,21 @@ Here you can access free samples and guides for our premium handbooks covering:
 
 ## 🛍️ Active Products Catalog
 
+### 🔥 Flagship Bundle: The Complete Android Engineer Bundle
+
+Everything you need to prep for and grow in an Android engineering career, bundled at one price ($19 instead of $41 separately — save $22 / 53%).
+
+Includes:
+* **Android Interview Question Bank (2026 Edition)** ($7) — 300 curated interview questions with production-grade Kotlin answers.
+* **Jetpack Compose Cookbook (Premium UI & Animations)** ($6) — 12 production-grade UI recipes.
+* **The Ultimate Android System Design & Tech Lead Bundle** ($19) — System Design Playbook + 3 bonus handbooks.
+* **Android Performance Optimization & Profiling Playbook** ($9) — Profiling tools, recomposition tracing, and stability reports.
+
+#### 🚀 Instant Action:
+* [👉 **Get the Complete Bundle on Gumroad ($19)**](https://yogirana.gumroad.com/l/fgwtmv) *(Save $22 / 53% vs buying separately — lifetime updates included)*
+
+---
+
 ### 1. Android Interview Question Bank (2026 Edition)
 
 A comprehensive, highly curated study database of **300 essential Android interview questions and answers** ranging from Junior to Senior level.
@@ -34,7 +49,7 @@ Stop wasting hours browsing outdated blog posts. Get a structured preparation ch
 * **System Design & Testing**: Multi-module architectures, offline-first syncs, Compose semantics testing.
 
 #### 🚀 Instant Action:
-* [👉 **Get the PDF eBook on Gumroad (₹499)**](https://yogirana.gumroad.com/l/ljzae) *(Includes print-ready, ad-free PDF with anti-piracy stamping and lifetime updates)*
+* [👉 **Get the PDF eBook on Gumroad ($7)**](https://yogirana.gumroad.com/l/ljzae) *(Includes print-ready, ad-free PDF with anti-piracy stamping and lifetime updates)*
 * [📖 **Browse 30 Free Sample Answers**](./android-interview-question-bank-2026/) *(Read 1 Junior, 1 Mid, and 1 Senior detailed answer from every category right here on GitHub)*
 
 ---
@@ -50,7 +65,7 @@ Stop debugging declarative UI glitches. Access copy-pasteable Kotlin code blocks
 * **State & Performance**: Scroll-state derivedStateOf buffering, zoom/pan gesture modifiers, custom keys & content types.
 
 #### 🚀 Instant Action:
-* [👉 **Get the PDF eBook on Gumroad (₹399)**](https://yogirana.gumroad.com/l/sriav) *(Includes print-ready, ad-free PDF with visual mockups and lifetime updates)*
+* [👉 **Get the PDF eBook on Gumroad ($6)**](https://yogirana.gumroad.com/l/sriav) *(Includes print-ready, ad-free PDF with visual mockups and lifetime updates)*
 * [📖 **Browse 2 Free Sample Recipes**](./jetpack-compose-cookbook/) *(Read full blueprints, design previews, and code analysis right here on GitHub)*
 
 ### 3. The Ultimate Android System Design & Tech Lead Bundle
@@ -64,7 +79,7 @@ Access production-grade Kotlin blueprints and architectural deep dives covering:
 * **Mobile Hardening & Security**: SSL certificate pinning configurations, Room database SQLCipher encryption, and Keystore-backed Biometric CryptoObject authentication.
 
 #### 🚀 Instant Action:
-* [👉 **Get the Ultimate Bundle on Gumroad ($19 / ₹1,599)**](https://yogirana.gumroad.com/l/nnxopw) *(Includes print-ready, ad-free PDFs of all 4 resources and lifetime updates)*
+* [👉 **Get the Ultimate Bundle on Gumroad ($19)**](https://yogirana.gumroad.com/l/nnxopw) *(Includes print-ready, ad-free PDFs of all 4 resources and lifetime updates)*
 * [📖 **Browse 2 Free Sample Chapters**](./android-system-design-playbook/) *(Read full blueprints, interactive sequence flowcharts, and under-the-hood code analysis right here on GitHub)*
 
 ---
@@ -80,7 +95,7 @@ Access production-grade Kotlin blueprints and performance profiling strategies c
 * **Dex & Bundle Hardening**: R8 tree-shaking and aggressive method inlining configs, stripping redundant Kotlin metadata annotations, automated release Baseline Profile generations, and classes.dex layout sorting.
 
 #### 🚀 Instant Action:
-* [👉 **Get the PDF Playbook on Gumroad (₹699 Launch Deal)**](https://yogirana.gumroad.com/l/fgscvl) *(Includes print-ready, ad-free PDF with performance traces and lifetime updates)*
+* [👉 **Get the PDF Playbook on Gumroad ($9)**](https://yogirana.gumroad.com/l/fgscvl) *(Includes print-ready, ad-free PDF with performance traces and lifetime updates)*
 * [📖 **Browse Free Sample Chapter**](./android-performance-playbook/) *(Read full stability reports, code blueprints, and under-the-hood analysis right here on GitHub)*
 
 ---
@@ -96,7 +111,7 @@ Access production-grade Kotlin blueprints and mobile security strategies coverin
 * **Device Integrity & Server-Side Attestation**: Google Play Integrity API requests, server-side Attestation JWS verdict decryption, and nonce-based anti-replay protection.
 
 #### 🚀 Instant Action:
-* [👉 **Get the PDF Playbook on Gumroad (₹799 Launch Deal)**](https://yogirana.gumroad.com/l/lspvc) *(Includes print-ready, ad-free PDF with security diagrams and lifetime updates)*
+* [👉 **Get the PDF Playbook on Gumroad ($9)**](https://yogirana.gumroad.com/l/lspvc) *(Includes print-ready, ad-free PDF with security diagrams and lifetime updates)*
 * [📖 **Browse Free Sample Chapter**](./android-security-playbook/) *(Read full Frida detection guides, code blueprints, and under-the-hood analysis right here on GitHub)*
 
 ---
@@ -112,7 +127,7 @@ Access production-grade Kotlin blueprints and custom Canvas strategies covering:
 * **Canvas Performance & Animations**: Shape morphing transitions, graphics layer hardware cache (`graphicsLayer`), GC thrashing allocation avoidance, and recomposition-free animations via draw lambdas.
 
 #### 🚀 Instant Action:
-* [👉 **Get the PDF Handbook on Gumroad (₹1,499)**](https://yogirana.gumroad.com/l/arjjrq) *(Includes print-ready, ad-free PDF with geometry diagrams, tokens sheet, and lifetime updates)*
+* [👉 **Get the PDF Handbook on Gumroad ($12)**](https://yogirana.gumroad.com/l/arjjrq) *(Includes print-ready, ad-free PDF with geometry diagrams, tokens sheet, and lifetime updates)*
 * [📖 **Browse Free Sample Chapter**](./jetpack-compose-canvas-blueprint/) *(Read recomposition-free animation blueprints, code listings, and study checklists right here on GitHub)*
 
 ---
@@ -128,7 +143,7 @@ Access production-grade Kotlin blueprints and core concurrency strategies coveri
 * **Testing & Advanced Concurrency**: TestCoroutineScheduler virtual time control, Channels vs Flows buffering, Mutex non-blocking synchronization locks, and rate-limiting token bucket implementations.
 
 #### 🚀 Instant Action:
-* [👉 **Get the Playbook on Gumroad (₹2,499 / ₹3,999)**](https://yogirana.gumroad.com/l/czrmy) *(Includes print-ready PDFs, 81-Page Master Playbook, and the full 2-Hour Audio companion)*
+* [👉 **Get the Playbook on Gumroad ($12 / $15)**](https://yogirana.gumroad.com/l/czrmy) *(Includes print-ready PDFs, 81-Page Master Playbook, and the full 2-Hour Audio companion)*
 * [📖 **Browse Free Sample Chapter**](./modern-kotlin-concurrency-blueprint/) *(Read the complete CPS state machine analysis, JVM-level coroutine threads, and code blueprints right here on GitHub)*
 
 ---
@@ -144,7 +159,7 @@ Access production-grade Kotlin blueprints and core Compose strategies covering:
 * **View Interoperability, Testing & Performance**: AndroidView / ComposeView interop boundaries, semantics tree node assertions, Compose stability rules (`@Stable`/`@Immutable`), and recomposition-free canvas drawing.
 
 #### 🚀 Instant Action:
-* [👉 **Get the Playbook on Gumroad (₹2,499 / ₹3,999)**](https://yogirana.gumroad.com/l/mtziu) *(Includes print-ready PDFs, 82-Page Master Playbook, and the full Audio Companion)*
+* [👉 **Get the Playbook on Gumroad ($12 / $15)**](https://yogirana.gumroad.com/l/mtziu) *(Includes print-ready PDFs, 82-Page Master Playbook, and the full Audio Companion)*
 * [📖 **Browse Free Sample Chapter**](./jetpack-compose-interview-prep/) *(Read under-the-hood Compose runtime internals, gap buffer memory tape, and sample answers right here on GitHub)*
 
 ---
@@ -161,7 +176,7 @@ Access production-grade cross-platform blueprints and architecture checklists co
 * **Concurrency & iOS Setup**: Multiplatform coroutine threading, Swift-friendly Flow observation, Xcode SPM/CocoaPods integration, and framework signing.
 
 #### 🚀 Instant Action:
-* [👉 **Get the Playbook on Gumroad (₹199 / ₹299)**](https://yogirana.gumroad.com/l/oeiqh) *(Includes print-ready PDFs, 38-Page Master Playbook, 10 individual topic handbooks, and KMP Starter Project code template)*
+* [👉 **Get the Playbook on Gumroad ($5 / $7)**](https://yogirana.gumroad.com/l/oeiqh) *(Includes print-ready PDFs, 38-Page Master Playbook, 10 individual topic handbooks, and KMP Starter Project code template)*
 * [📖 **Browse Free Sample Chapter**](./kotlin-multiplatform-cookbook/) *(Read Recipe 1: KMP Setup & Gradle version catalog configurations right here on GitHub)*
 
 ---
@@ -226,7 +241,7 @@ Access production-grade Kotlin blueprints and on-device AI strategies covering:
 * **Memory & Performance Constraints**: Token budget guidelines, context window management, avoiding main-thread GC thrashing, and lifecycle binding.
 
 #### 🚀 Instant Action:
-* [👉 **Get the Playbook on Gumroad (₹249 / ₹499)**](https://yogirana.gumroad.com/l/vxtqel) *(Includes print-ready, ad-free PDF guidebook and the Android Studio chat app starter code template)*
+* [👉 **Get the Playbook on Gumroad ($5 / $8)**](https://yogirana.gumroad.com/l/vxtqel) *(Includes print-ready, ad-free PDF guidebook and the Android Studio chat app starter code template)*
 * [📖 **Browse Free Sample Chapter**](./android-on-device-ai-playbook/) *(Read the complete client wrapper, fallback setup, and code blueprints right here on GitHub)*
 
 ---
@@ -244,7 +259,7 @@ Access production-grade Kotlin blueprints and snapshot testing strategies coveri
 * **Version & Asset Resolution**: Resolving K2 compiler plugin collisions, font pre-loads, and mocking remote Coil image loaders.
 
 #### 🚀 Instant Action:
-* [👉 **Get the Playbook on Gumroad (₹199 / ₹399)**](https://yogirana.gumroad.com/l/screenshot-testing-playbook) *(Includes print-ready, ad-free PDF guidebook and the Android Studio project with pre-configured gradle setups & GitHub Actions workflows)*
+* [👉 **Get the Playbook on Gumroad ($5 / $8)**](https://yogirana.gumroad.com/l/screenshot-testing-playbook) *(Includes print-ready, ad-free PDF guidebook and the Android Studio project with pre-configured gradle setups & GitHub Actions workflows)*
 * [📖 **Browse Free Sample Chapter**](./android-screenshot-testing-playbook/) *(Read full Junit test structures, layout configurations, and code blueprints right here on GitHub)*
 
 ---
@@ -276,7 +291,7 @@ Access 12 in-depth testing topics covering:
 * **Test Strategy, CI & Reliability**: The Android test pyramid, diagnosing flaky tests via Clock and dispatcher injection, and sharded GitHub Actions test matrices.
 
 #### 🚀 Instant Action:
-* [👉 **Get the PDF Playbook on Gumroad (₹599)**](https://yogirana.gumroad.com/l/android-testing-playbook) *(Includes print-ready PDF and lifetime updates)*
+* [👉 **Get the PDF Playbook on Gumroad ($8)**](https://yogirana.gumroad.com/l/android-testing-playbook) *(Includes print-ready PDF and lifetime updates)*
 * [📖 **Browse Free Sample Chapter**](./android-testing-playbook/) *(Read the full Turbine + Fake Repository ViewModel testing chapter right here on GitHub)*
 
 ---
@@ -292,7 +307,7 @@ Access 12 in-depth adaptive UI topics covering:
 * **Shipping It**: Desktop windowing & multi-window (including Activity Embedding), predictive back that respects pane state, and testing adaptive layouts against the exact Play Console large-screen checklist.
 
 #### 🚀 Instant Action:
-* [👉 **Get the PDF Playbook on Gumroad (₹699)**](https://yogirana.gumroad.com/l/android-adaptive-ui-playbook) *(Includes print-ready PDF and lifetime updates)*
+* [👉 **Get the PDF Playbook on Gumroad ($9)**](https://yogirana.gumroad.com/l/android-adaptive-ui-playbook) *(Includes print-ready PDF and lifetime updates)*
 * [📖 **Browse Free Sample Chapter**](./android-adaptive-ui-playbook/) *(Read the full WindowSizeClass & Breakpoints chapter right here on GitHub)*
 
 ---
@@ -310,7 +325,7 @@ Access 30 in-depth questions across 6 chapters:
 * **Full Mock Walkthroughs**: Instagram's feed, a WhatsApp-style chat app, Dropbox-style file sync, Uber-style live tracking, and Spotify-style offline downloads — each synthesizing patterns from the earlier chapters end to end.
 
 #### 🚀 Instant Action:
-* [👉 **Get the PDF on Gumroad (₹599)**](https://yogirana.gumroad.com/l/android-system-design-interview-bank) *(Includes print-ready PDF and lifetime updates)*
+* [👉 **Get the PDF on Gumroad ($8)**](https://yogirana.gumroad.com/l/android-system-design-interview-bank) *(Includes print-ready PDF and lifetime updates)*
 * [📖 **Browse Free Sample Question**](./android-system-design-interview-bank/) *(Read the full Offline-First Note-Taking App question right here on GitHub)*
 
 ---
@@ -329,7 +344,7 @@ Access 27 problems across 7 chapters:
 * **Heaps & Top-K**: top-k battery drains, k-closest cached locations, and rolling median frame time.
 
 #### 🚀 Instant Action:
-* [👉 **Get the PDF on Gumroad (₹499)**](https://yogirana.gumroad.com/l/android-coding-round-question-bank) *(Includes print-ready PDF and lifetime updates)*
+* [👉 **Get the PDF on Gumroad ($7)**](https://yogirana.gumroad.com/l/android-coding-round-question-bank) *(Includes print-ready PDF and lifetime updates)*
 * [📖 **Browse Free Sample Question**](./android-coding-round-question-bank/) *(Read the full Debounce-a-Search-API-Call question right here on GitHub)*
 
 ---

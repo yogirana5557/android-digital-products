@@ -6,9 +6,9 @@ Large-screen and foldable users spend meaningfully more than phone-only users, a
 
 ---
 
-## 🛍️ Get the Full Playbook (₹699)
+## 🛍️ Get the Full Playbook ($9)
 If you find this checklist and sample helpful, you can purchase the complete compiled, ad-free PDF eBook containing all 12 topics, code blueprints, and architectural breakdowns:
-* [👉 **Buy the PDF Playbook on Gumroad (₹699)**](https://yogirana.gumroad.com/l/android-adaptive-ui-playbook) *(Includes print-ready PDF and lifetime updates)*
+* [👉 **Buy the PDF Playbook on Gumroad ($9)**](https://yogirana.gumroad.com/l/android-adaptive-ui-playbook) *(Includes print-ready PDF and lifetime updates)*
 
 ---
 
@@ -89,4 +89,4 @@ fun ProductListingScreen(widthSizeClass: WindowWidthSizeClass) {
 
 ## 🧪 Get the Full Playbook
 Access all **12 adaptive UI topics** across foundations, foldables, new Compose APIs, and shipping concerns, complete with production-grade code blueprints and under-the-hood analysis:
-* [👉 **Buy the PDF Playbook on Gumroad (₹699)**](https://yogirana.gumroad.com/l/android-adaptive-ui-playbook)
+* [👉 **Buy the PDF Playbook on Gumroad ($9)**](https://yogirana.gumroad.com/l/android-adaptive-ui-playbook)

@@ -6,9 +6,9 @@ This handbook is designed for senior and lead Android software engineers who wan
 
 ---
 
-## 🛍️ Get the Full Playbook (₹599)
+## 🛍️ Get the Full Playbook ($8)
 If you find this checklist and sample helpful, you can purchase the complete compiled, ad-free PDF eBook containing all 12 topics, code blueprints, and architectural breakdowns:
-* [👉 **Buy the PDF Playbook on Gumroad (₹599)**](https://yogirana.gumroad.com/l/android-testing-playbook) *(Includes print-ready PDF and lifetime updates)*
+* [👉 **Buy the PDF Playbook on Gumroad ($8)**](https://yogirana.gumroad.com/l/android-testing-playbook) *(Includes print-ready PDF and lifetime updates)*
 
 ---
 
@@ -111,4 +111,4 @@ class OrdersViewModelTest {
 
 ## 🧪 Get the Full Playbook
 Access all **12 testing topics** across unit, UI, and integration testing, complete with production-grade code blueprints and under-the-hood analysis:
-* [👉 **Buy the PDF Playbook on Gumroad (₹599)**](https://yogirana.gumroad.com/l/android-testing-playbook)
+* [👉 **Buy the PDF Playbook on Gumroad ($8)**](https://yogirana.gumroad.com/l/android-testing-playbook)

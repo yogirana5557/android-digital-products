@@ -6,9 +6,9 @@ Most "mobile system design" prep material is written generically enough to cover
 
 ---
 
-## 🛍️ Get the Full Question Bank (₹599)
+## 🛍️ Get the Full Question Bank ($8)
 If you find this checklist and sample helpful, you can purchase the complete compiled, ad-free PDF containing all 30 questions, code blueprints, and trade-off breakdowns:
-* [👉 **Buy the PDF on Gumroad (₹599)**](https://yogirana.gumroad.com/l/android-system-design-interview-bank) *(Includes print-ready PDF and lifetime updates)*
+* [👉 **Buy the PDF on Gumroad ($8)**](https://yogirana.gumroad.com/l/android-system-design-interview-bank) *(Includes print-ready PDF and lifetime updates)*
 
 ---
 
@@ -123,4 +123,4 @@ class NoteRepository(
 
 ## 🧪 Get the Full Question Bank
 Access all **30 questions across 6 chapters** — offline-first sync, caching, real-time systems, app architecture at scale, mobile-specific trade-offs, and 5 full mock walkthroughs — complete with Kotlin code blueprints and trade-off analysis:
-* [👉 **Buy the PDF on Gumroad (₹599)**](https://yogirana.gumroad.com/l/android-system-design-interview-bank)
+* [👉 **Buy the PDF on Gumroad ($8)**](https://yogirana.gumroad.com/l/android-system-design-interview-bank)

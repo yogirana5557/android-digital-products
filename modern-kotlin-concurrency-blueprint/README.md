@@ -6,12 +6,12 @@ This handbook is designed for senior and lead Android software engineers prepari
 
 ---
 
-## 🛍️ Get the Full Playbook (₹2,499 / ₹3,999)
+## 🛍️ Get the Full Playbook ($12 / $15)
 
 Get the complete compiled, ad-free PDF eBook containing all 55 questions, code blueprints, and the full 2-hour audio study companion:
-* [👉 **Buy the PDF Playbook on Gumroad (₹2,499 / ₹3,999)**](https://yogirana.gumroad.com/l/czrmy)
-  - **Standard Edition (₹2,499)**: Includes print-ready 81-Page Master Playbook + 6 topic handbooks.
-  - **Premium Edition (₹3,999)**: Includes all PDFs + the full 2-Hour Audio prep companion: *"Cracking the Senior Android Coroutine Interview"*.
+* [👉 **Buy the PDF Playbook on Gumroad ($12 / $15)**](https://yogirana.gumroad.com/l/czrmy)
+  - **Standard Edition ($12)**: Includes print-ready 81-Page Master Playbook + 6 topic handbooks.
+  - **Premium Edition ($15)**: Includes all PDFs + the full 2-Hour Audio prep companion: *"Cracking the Senior Android Coroutine Interview"*.
 
 ---
 
@@ -120,4 +120,4 @@ fun runConcurrencyDemo() = runBlocking {
 ## ⚡ Get the Full Playbook
 
 Access all **55 advanced questions and deep dives** complete with diagrams, bytecode analyses, and blueprints:
-* [👉 **Buy the PDF Playbook on Gumroad (₹2,499 / ₹3,999)**](https://yogirana.gumroad.com/l/czrmy)
+* [👉 **Buy the PDF Playbook on Gumroad ($12 / $15)**](https://yogirana.gumroad.com/l/czrmy)

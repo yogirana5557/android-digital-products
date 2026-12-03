@@ -6,9 +6,9 @@ This handbook is designed for senior and lead Android software engineers who wan
 
 ---
 
-## 🛍️ Get the Full Playbook (₹799 / ₹999)
+## 🛍️ Get the Full Playbook ($9)
 If you find this checklist and sample helpful, you can purchase the complete compiled, ad-free PDF eBook containing all 20 topics, security diagrams, and code wrappers:
-* [👉 **Buy the PDF Handbook on Gumroad (₹799 Launch Deal)**](https://yogirana.gumroad.com/l/lspvc) *(Includes print-ready PDF, vector flowcharts, and lifetime updates)*
+* [👉 **Buy the PDF Handbook on Gumroad ($9)**](https://yogirana.gumroad.com/l/lspvc) *(Includes print-ready PDF, vector flowcharts, and lifetime updates)*
 
 ---
 
@@ -118,4 +118,4 @@ class FridaHookDetector {
 
 ## ⚡ Get the Full Playbook
 Access all **20 advanced security topics** complete with flowcharts, cryptographic blueprints, and attestation guides:
-* [👉 **Buy the PDF Playbook on Gumroad (₹799 Launch Deal)**](https://yogirana.gumroad.com/l/lspvc)
+* [👉 **Buy the PDF Playbook on Gumroad ($9)**](https://yogirana.gumroad.com/l/lspvc)

@@ -6,9 +6,9 @@ This handbook is designed for senior Android software engineers and UI developer
 
 ---
 
-## 🛍️ Get the Complete Handbook (₹1,499)
+## 🛍️ Get the Complete Handbook ($12)
 If you find this checklist and sample helpful, you can purchase the complete compiled, ad-free, high-fidelity PDF eBook containing all 4 chapters, 12 topics, and copy-pasteable Kotlin blueprints:
-* [👉 **Buy the PDF Handbook on Gumroad (₹1,499)**](https://yogirana.gumroad.com/l/arjjrq) *(Includes print-ready PDF and lifetime updates)*
+* [👉 **Buy the PDF Handbook on Gumroad ($12)**](https://yogirana.gumroad.com/l/arjjrq) *(Includes print-ready PDF and lifetime updates)*
 
 ---
 
@@ -93,4 +93,4 @@ By reading the `scale.value` directly inside the `drawBehind` lambda, the compos
 
 ## ⚡ Get the Full Handbook
 Access all **12 advanced topics** with full code blueprints, visual geometry diagrams, and summary cheat sheets:
-* [👉 **Get the complete PDF on Gumroad (₹1,499)**](https://yogirana.gumroad.com/l/arjjrq)
+* [👉 **Get the complete PDF on Gumroad ($12)**](https://yogirana.gumroad.com/l/arjjrq)

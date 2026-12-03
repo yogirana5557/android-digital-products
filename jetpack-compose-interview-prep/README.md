@@ -6,12 +6,12 @@ This handbook is designed for senior and lead Android software engineers prepari
 
 ---
 
-## 🛍️ Get the Full Playbook (₹2,499 / ₹3,999)
+## 🛍️ Get the Full Playbook ($12 / $15)
 
 Get the complete compiled, ad-free PDF eBook containing all 55 questions, code blueprints, and the full audio study companion:
-* [👉 **Buy the PDF Playbook on Gumroad (₹2,499 / ₹3,999)**](https://yogirana.gumroad.com/l/mtziu)
-  - **Standard Edition (₹2,499)**: Includes print-ready 82-Page Master Playbook + 7 topic handbooks.
-  - **Premium Edition (₹3,999)**: Includes all PDFs + the full Audio Study Companion.
+* [👉 **Buy the PDF Playbook on Gumroad ($12 / $15)**](https://yogirana.gumroad.com/l/mtziu)
+  - **Standard Edition ($12)**: Includes print-ready 82-Page Master Playbook + 7 topic handbooks.
+  - **Premium Edition ($15)**: Includes all PDFs + the full Audio Study Companion.
 
 ---
 
