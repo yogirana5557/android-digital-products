@@ -582,7 +582,10 @@
     <header>
         <div class="container nav-container">
             <a href="#" class="logo">📱 Android<span>Suite</span></a>
-            <ul class="nav-links">
+            <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+            <ul class="nav-links" id="primary-nav">
                 <li><a href="#catalog">Product Catalog</a></li>
                 <li><a href="#faq">FAQ</a></li>
                 <li><a href="#about">About the Author</a></li>
@@ -1828,6 +1831,21 @@
             document.querySelectorAll('[data-jump-filter]').forEach((btn) => {
                 btn.addEventListener('click', () => applyFilter(btn.getAttribute('data-jump-filter')));
             });
+
+            const navToggle = document.getElementById('nav-toggle');
+            const primaryNav = document.getElementById('primary-nav');
+            if (navToggle && primaryNav) {
+                navToggle.addEventListener('click', () => {
+                    const open = primaryNav.classList.toggle('is-open');
+                    navToggle.setAttribute('aria-expanded', String(open));
+                });
+                primaryNav.querySelectorAll('a').forEach((link) => {
+                    link.addEventListener('click', () => {
+                        primaryNav.classList.remove('is-open');
+                        navToggle.setAttribute('aria-expanded', 'false');
+                    });
+                });
+            }
         })();
     </script>
 
