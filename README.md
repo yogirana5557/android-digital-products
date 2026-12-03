@@ -36,6 +36,20 @@ Includes:
 
 ---
 
+### 🎯 Interview Prep Bundle: The Complete Android Interview Loop Bundle (2026 Edition)
+
+All 3 technical rounds of the Android interview loop in one bundle (**172 pages, 357 worked questions & problems** — **$15 instead of $22 separately, save $7 / 32%**).
+
+Includes:
+* **Android Interview Question Bank (2026 Edition)** (99 pages, $7) — 300 curated conceptual & deep-dive Q&As.
+* **Android Coding Round Question Bank (2026 Edition)** (26 pages, $7) — 27 Android-framed Kotlin DSA problems with Big-O & follow-ups.
+* **Android System Design Interview Question Bank (2026 Edition)** (47 pages, $8) — 30 design prompts + 5 full mock app walkthroughs.
+
+#### 🚀 Instant Action:
+* [👉 **Get the Complete Interview Loop Bundle on Gumroad ($15)**](https://yogirana.gumroad.com/l/android-interview-loop-bundle) *(Includes all 3 print-ready PDFs and lifetime updates)*
+
+---
+
 ### 1. Android Interview Question Bank (2026 Edition)
 
 A comprehensive, highly curated study database of **300 essential Android interview questions and answers** ranging from Junior to Senior level.
