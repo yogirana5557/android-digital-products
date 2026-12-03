@@ -552,6 +552,48 @@ header {
     cursor: not-allowed;
 }
 
+/* FAQ Section */
+.faq {
+    border-top: 1px solid var(--border-color);
+    padding: 72px 0;
+}
+
+.faq-title {
+    font-family: var(--font-display);
+    font-size: 32px;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: -0.8px;
+    margin-bottom: 36px;
+}
+
+.faq-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.faq-item {
+    background: rgba(30, 41, 59, 0.3);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 24px 28px;
+}
+
+.faq-item h3 {
+    font-family: var(--font-display);
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 10px;
+}
+
+.faq-item p {
+    color: var(--text-secondary);
+    font-size: 14.5px;
+    line-height: 1.6;
+}
+
 /* About Author Section */
 .about {
     border-top: 1px solid var(--border-color);
@@ -680,5 +722,9 @@ footer {
         grid-template-columns: 1fr;
         gap: 30px;
         text-align: center;
+    }
+
+    .faq-grid {
+        grid-template-columns: 1fr;
     }
 }

@@ -3,21 +3,566 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AndroidDev Suite - Premium Android Developer Handbooks & Resources</title>
+    <title>AndroidDev Suite — Android Interview Questions, Jetpack Compose &amp; System Design Handbooks (2026)</title>
     
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📱</text></svg>">
     
     <!-- Meta tags for SEO -->
-    <meta name="description" content="Premium digital products and handbooks for Android software engineers. Curated by Yadnyesh Rana. Ace your interviews, master Jetpack Compose, and learn app scaling.">
-    <meta name="keywords" content="Android, Developer, Digital Products, eBook, Interview questions, Jetpack Compose, System Design, Yadnyesh Rana">
+    <meta name="description" content="21 print-ready Android engineering handbooks, 300+ Kotlin interview Q&amp;As, Jetpack Compose UI cookbooks, KMP recipes, and Android system design guides by Senior Android Engineer Yadnyesh Rana.">
+    <meta name="keywords" content="Android interview questions 2026, Android system design interview, Jetpack Compose cookbook, Kotlin coroutines interview prep, Kotlin Multiplatform, Android performance optimization, Android coding round DSA, Yadnyesh Rana">
     <meta name="author" content="Yadnyesh Rana">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#020617">
+    <link rel="canonical" href="https://android-digital-products.vercel.app/">
     
     <!-- Open Graph (Facebook / LinkedIn) -->
-    <meta property="og:title" content="AndroidDev Suite - Premium Developer Resources">
-    <meta property="og:description" content="Handbooks, cookbooks, and study banks to level up your Android engineering career.">
-    <meta property="og:url" content="https://android-digital-products.vercel.app">
+    <meta property="og:site_name" content="AndroidDev Suite">
+    <meta property="og:title" content="AndroidDev Suite — Android Interview Prep, Compose &amp; System Design Handbooks">
+    <meta property="og:description" content="300+ curated Android interview Q&amp;As, coding round DSA problems, Jetpack Compose recipes, and 4 free developer cheat sheets.">
+    <meta property="og:url" content="https://android-digital-products.vercel.app/">
     <meta property="og:type" content="website">
+    <meta property="og:image" content="https://android-digital-products.vercel.app/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="AndroidDev Suite — 21 Android Engineering Handbooks &amp; Interview Guides">
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AndroidDev Suite — Android Interview &amp; Architecture Handbooks (2026)">
+    <meta name="twitter:description" content="21 print-ready Android engineering PDFs, Kotlin code blueprints, and free GitHub samples.">
+    <meta name="twitter:image" content="https://android-digital-products.vercel.app/og-image.png">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "AndroidDev Suite",
+      "url": "https://android-digital-products.vercel.app/",
+      "description": "21 print-ready Android engineering handbooks, interview question banks, Jetpack Compose cookbooks, and system design guides by Yadnyesh Rana.",
+      "author": {
+        "@type": "Person",
+        "name": "Yadnyesh Rana",
+        "jobTitle": "Senior Android Engineer",
+        "url": "https://yadnyesh.vercel.app/",
+        "sameAs": [
+          "https://github.com/yogirana5557/android-digital-products",
+          "https://yogirana.gumroad.com/"
+        ]
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "AndroidDev Suite Digital Catalog",
+      "numberOfItems": 21,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Product",
+            "name": "The Complete Android Engineer Bundle",
+            "description": "Everything you need to prep for and grow in an Android engineering career, bundled at one price. Includes the Interview Question Bank, Compose Cookbook, Tech Lead System Design Bundle, and Performance Playbook.",
+            "image": "https://android-digital-products.vercel.app/cover-bundle.png",
+            "url": "https://yogirana.gumroad.com/l/fgwtmv",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "19",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/fgwtmv"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Product",
+            "name": "The Complete Android Interview Loop Bundle (2026 Edition)",
+            "description": "All three rounds of the Android interview loop in one bundle. Includes the Android Interview Question Bank (300 conceptual Q&As, 99 pages), Android Coding Round Question Bank (27 Android-framed Kotlin DSA problems, 26 pages), and Android System Design Interview Question Bank (30 design prompts + 5 full mock walkthroughs, 47 pages).",
+            "image": "https://android-digital-products.vercel.app/cover-android-interview-loop-bundle.png",
+            "url": "https://yogirana.gumroad.com/l/android-interview-loop-bundle",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "15",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/android-interview-loop-bundle"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Product",
+            "name": "Android Interview Question Bank (2026 Edition)",
+            "description": "Stop wasting hours browsing outdated blogs. Get instant access to 300 highly curated interview questions and comprehensive, production-grade Kotlin answers covering Kotlin, Jetpack Compose, Coroutines, Flow, Hilt, Room, and App Performance.",
+            "image": "https://android-digital-products.vercel.app/cover.png",
+            "url": "https://yogirana.gumroad.com/l/ljzae",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "7",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/ljzae"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "Product",
+            "name": "Jetpack Compose Cookbook (Premium UI & Animations)",
+            "description": "Accelerate your declarative UI development. Get instant access to 12 production-grade, highly optimized recipes complete with copy-pasteable Kotlin code, detailed API deep dives, and beautiful visual design blueprints.",
+            "image": "https://android-digital-products.vercel.app/cover-compose.png",
+            "url": "https://yogirana.gumroad.com/l/sriav",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "6",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/sriav"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "Product",
+            "name": "The Ultimate Android System Design & Tech Lead Bundle",
+            "description": "Get the complete blueprint to transition from Senior Engineer to Tech Lead / Architect. Includes the flagship System Design Playbook, plus three premium bonuses: the 2026 Interview Question Bank, the Jetpack Compose Custom UI Cookbook, and the Android Gradle Optimization Cheat Sheet.",
+            "image": "https://android-digital-products.vercel.app/cover-system-design.png",
+            "url": "https://yogirana.gumroad.com/l/nnxopw",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "19",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/nnxopw"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "Product",
+            "name": "Android Performance Optimization & Profiling Playbook",
+            "description": "Master high-end Android performance engineering. Get instant access to 12 advanced performance chapters complete with vector flowcharts, manual heap dump analysis guides, JIT/AOT compiler deep dives, Compose compiler stability optimization, and custom benchmark testing scripts.",
+            "image": "https://android-digital-products.vercel.app/cover-performance.png",
+            "url": "https://yogirana.gumroad.com/l/fgscvl",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "9",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/fgscvl"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "Product",
+            "name": "Android Security, Hardening & Reverse Engineering Handbook",
+            "description": "Master advanced mobile security engineering. Get instant access to 20 advanced security topics complete with vector flowcharts, dynamic memory map checkers, Frida hooking detectors, SQLCipher database setups, and backend Play Integrity token verifiers.",
+            "image": "https://android-digital-products.vercel.app/cover-security.png",
+            "url": "https://yogirana.gumroad.com/l/lspvc",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "9",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/lspvc"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "Product",
+            "name": "Jetpack Compose Custom UI Masterclass",
+            "description": "Master advanced custom graphics, drawing, gestures, and custom layouts in Compose. Get instant access to a 37-page print-ready handbook complete with 12 high-fidelity geometry SVG diagrams, copy-pasteable Kotlin code blueprints (Bezier charts, dial knobs, joysticks, nested scroll connections), and release optimization checklists.",
+            "image": "https://android-digital-products.vercel.app/cover-compose-canvas.png",
+            "url": "https://yogirana.gumroad.com/l/arjjrq",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "12",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/arjjrq"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "Product",
+            "name": "Modern Kotlin & Concurrency: Ultimate Interview Prep Blueprint",
+            "description": "Master the concurrency loops and core Kotlin mechanics tested by top-tier tech companies. Get instant access to an 81-page playbook with 55 senior-level questions, continuation Passing Style (CPS) state machine bytecode breakdowns, supervisor job hierarchies, reactive Flow buffer pipelines, virtual time testing, and a custom token-bucket rate limiter.",
+            "image": "https://android-digital-products.vercel.app/cover-kotlin-concurrency.png",
+            "url": "https://yogirana.gumroad.com/l/czrmy",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "12",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/czrmy"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@type": "Product",
+            "name": "Jetpack Compose & UI Architecture: Ultimate Interview Prep Blueprint",
+            "description": "Master the declarative UI and UI architecture loops tested by top-tier tech companies. Get instant access to an 82-page playbook with 55 senior-level questions, Compose runtime slot table and gap buffer internals, snapshot state systems, custom measure-and-place layouts, pointer input gesture processing, stability annotations optimization, and Google interview loop strategies.",
+            "image": "https://android-digital-products.vercel.app/cover-compose-prep.png",
+            "url": "https://yogirana.gumroad.com/l/mtziu",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "12",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/mtziu"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@type": "Product",
+            "name": "Kotlin Multiplatform & Compose Multiplatform: Premium Developer Cookbook",
+            "description": "Master the cross-platform pipeline. Get instant access to 10 modular coding blueprints covering KMP setup, centralized version catalogs, shared Ktor HttpClient engines, local persistence with Room Multiplatform, Compose resources configuration (fonts, images, strings), Koin dependency injection contexts, Voyager stack navigation, expect/actual platform APIs, multithreading flow observers, local caching settings, and Swift framework Xcode integrations.",
+            "image": "https://android-digital-products.vercel.app/cover-kmp-cookbook.png",
+            "url": "https://yogirana.gumroad.com/l/oeiqh",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "5",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/oeiqh"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": "Product",
+            "name": "Kotlin Multiplatform & Concurrency: Developer Cheat Sheet",
+            "description": "A high-performance quick-reference card detailing Kotlin 2.4.0 centralized version catalog configurations, target architectures, Ktor shared engines, Koin injection patterns, Swift coroutines observers, and thread pool dispatch loops.",
+            "image": "https://android-digital-products.vercel.app/cover-kmp-cheatsheet.png",
+            "url": "https://yogirana.gumroad.com/l/cddkph",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/cddkph"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@type": "Product",
+            "name": "Jetpack Compose Performance & Recomposition: Developer Cheat Sheet",
+            "description": "A high-performance reference card detailing recomposition-bypass modifiers, state read deferrals, stability optimizations, stability report configurations, and lazy list recycling patterns.",
+            "image": "https://android-digital-products.vercel.app/cover-compose-performance.png",
+            "url": "https://yogirana.gumroad.com/l/ftupd",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/ftupd"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@type": "Product",
+            "name": "Android System Design & Architecture: Developer Checklist",
+            "description": "A comprehensive, 12-page reference checklist and codebase blueprint detailing monorepos, offline-first syncing pipelines, local database encryption, hardware biometrics, and coroutine execution boundaries.",
+            "image": "https://android-digital-products.vercel.app/cover-system-design-checklist.png",
+            "url": "https://yogirana.gumroad.com/l/ohezxb",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/ohezxb"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "item": {
+            "@type": "Product",
+            "name": "Android On-Device AI: Gemini Nano & AI Edge SDK Playbook",
+            "description": "Master local generative model execution on flagship NPUs. Learn how to configure local AI dependencies, whitelist device access, direct-bind to AICore service, orchestrate custom token stream flows, write compact local prompt context structures, and implement robust repository-pattern hybrid fallbacks to cloud Gemini Pro APIs.",
+            "image": "https://android-digital-products.vercel.app/cover-gemini-nano.png",
+            "url": "https://yogirana.gumroad.com/l/vxtqel",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "5",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/vxtqel"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "item": {
+            "@type": "Product",
+            "name": "Modern Android Screenshot Testing Playbook",
+            "description": "Learn JVM-based visual regression testing. Configure gradle pipelines, write lightning-fast screenshot assertions on mock LayoutLibs, manage multi-frame state transitions using Robolectric simulators, and automate pixel-perfect visual audits directly on GitHub Actions pull request workflows.",
+            "image": "https://android-digital-products.vercel.app/cover-screenshot-testing.png",
+            "url": "https://yogirana.gumroad.com/l/screenshot-testing-playbook",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "5",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/screenshot-testing-playbook"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "item": {
+            "@type": "Product",
+            "name": "Android Gradle Build Speed & Centralized build-logic Cheat Sheet",
+            "description": "A high-performance system engineering playbook detailing properties optimizations, composite build-logic precompiled Kotlin DSL scripts, KAPT to KSP migrations, lazy task registrations, and deep diagnostic build scans.",
+            "image": "https://android-digital-products.vercel.app/cover-gradle-cheatsheet.png",
+            "url": "https://yogirana.gumroad.com/l/gradle-optimization-cheatsheet",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/gradle-optimization-cheatsheet"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "item": {
+            "@type": "Product",
+            "name": "Android & Compose Testing Playbook",
+            "description": "Stop shipping tests that only prove your code compiles. Get instant access to 12 senior-level testing topics covering JUnit5, MockK, Turbine, Jetpack Compose UI testing, Hilt & Room integration testing, and the CI strategy that keeps a growing suite fast instead of flaky.",
+            "image": "https://android-digital-products.vercel.app/cover-testing-playbook.png",
+            "url": "https://yogirana.gumroad.com/l/android-testing-playbook",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "8",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/android-testing-playbook"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "item": {
+            "@type": "Product",
+            "name": "Jetpack Compose Adaptive UI & Foldables Playbook",
+            "description": "Stop stretching a phone layout wider and calling it tablet support. Get instant access to 12 senior-level topics covering WindowSizeClass, canonical list-detail/supporting-pane layouts, foldable hinge detection with Jetpack WindowManager, the new NavigationSuiteScaffold and MediaQuery-style APIs, desktop windowing, and the exact Play Console large-screen checklist.",
+            "image": "https://android-digital-products.vercel.app/cover-adaptive-ui-playbook.png",
+            "url": "https://yogirana.gumroad.com/l/android-adaptive-ui-playbook",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "9",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/android-adaptive-ui-playbook"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "item": {
+            "@type": "Product",
+            "name": "Android System Design Interview Question Bank (2026 Edition)",
+            "description": "30 real \"design X\" prompts Android interviewers actually ask — with worked answers, not bullet notes. Kotlin/Android-specific, not another generic \"mobile\" course bundle: offline-first sync, caching, real-time systems, app architecture at scale, mobile-specific trade-offs, and 5 full mock walkthroughs (Instagram's feed, WhatsApp-style chat, Dropbox-style sync, Uber-style tracking, Spotify-style offline downloads).",
+            "image": "https://android-digital-products.vercel.app/cover-android-system-design-interview-bank.png",
+            "url": "https://yogirana.gumroad.com/l/android-system-design-interview-bank",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "8",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/android-system-design-interview-bank"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "item": {
+            "@type": "Product",
+            "name": "Android Coding Round Question Bank (2026 Edition)",
+            "description": "27 Kotlin DSA coding problems framed exactly the way Android interviewers actually ask them — an LRU cache that's really about evicting bitmap thumbnails, a sliding window that's really about debouncing a search bar, a graph cycle check that's really about Gradle module dependencies. Full worked Kotlin solutions, Big-O analysis, and the realistic follow-up question for every problem.",
+            "image": "https://android-digital-products.vercel.app/cover-android-coding-round-question-bank.png",
+            "url": "https://yogirana.gumroad.com/l/android-coding-round-question-bank",
+            "brand": {
+              "@type": "Brand",
+              "name": "AndroidDev Suite"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "7",
+              "priceCurrency": "USD",
+              "availability": "https://schema.org/InStock",
+              "url": "https://yogirana.gumroad.com/l/android-coding-round-question-bank"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are these handbooks updated for 2026 Kotlin, Jetpack Compose, and Android APIs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every guide targets modern Android engineering stacks—including Kotlin 2.x, Jetpack Compose, Coroutines & Flow, Hilt, Room, Gradle Kotlin DSL, and Material3 Adaptive—and includes lifetime updates on Gumroad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I preview sample chapters and code before buying?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every paid handbook and question bank has free sample chapters, worked interview answers, and production Kotlin code blueprints hosted publicly on our GitHub repository, plus 4 completely free ($0+) PDF cheat sheets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What format are the products delivered in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All guides are delivered immediately after checkout as print-ready, ad-free vector PDFs with selectable Kotlin code blocks and diagrams. Selected cookbooks and interview blueprints also include starter project zips or audio study companions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which bundle should I pick: Interview Loop ($15) or Complete Engineer ($19)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pick The Complete Android Interview Loop Bundle ($15) if your immediate goal is passing technical interviews (300 Q&As + 27 Kotlin coding problems + 30 system design prompts). Pick The Complete Android Engineer Bundle ($19) for broader architecture, Compose UI, and performance mastery alongside the 300 Q&As."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,12 +584,14 @@
             <a href="#" class="logo">📱 Android<span>Suite</span></a>
             <ul class="nav-links">
                 <li><a href="#catalog">Product Catalog</a></li>
+                <li><a href="#faq">FAQ</a></li>
                 <li><a href="#about">About the Author</a></li>
-                <li><a href="https://github.com/yogirana5557/android-digital-products" target="_blank" class="btn-nav">🐙 View Github</a></li>
+                <li><a href="https://github.com/yogirana5557/android-digital-products" target="_blank" rel="noopener noreferrer" class="btn-nav">🐙 View Github</a></li>
             </ul>
         </div>
     </header>
 
+    <main>
     <!-- Hero Section -->
     <section class="hero">
         <div class="container">
@@ -82,7 +629,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-bundle"></div>
+                        <div class="book-cover cover-bundle" role="img" aria-label="The Complete Android Engineer Bundle cover"></div>
                     </div>
                 </div>
 
@@ -132,7 +679,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-android-interview-loop-bundle"></div>
+                        <div class="book-cover cover-android-interview-loop-bundle" role="img" aria-label="The Complete Android Interview Loop Bundle (2026 Edition) cover"></div>
                     </div>
                 </div>
 
@@ -169,7 +716,7 @@
                             <span>One-time purchase / Lifetime updates</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-interview-question-bank-2026" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-interview-question-bank-2026" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Samples
                             </a>
                             <a href="https://yogirana.gumroad.com/l/android-interview-loop-bundle" class="btn btn-primary" data-gumroad-single-product="true">
@@ -185,7 +732,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-interview"></div>
+                        <div class="book-cover cover-interview" role="img" aria-label="Android Interview Question Bank (2026 Edition) cover"></div>
                     </div>
                 </div>
                 
@@ -222,7 +769,7 @@
                             <span>One-time purchase / Lifetime updates</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-interview-question-bank-2026" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-interview-question-bank-2026" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse 30 Samples
                             </a>
                             <a href="https://yogirana.gumroad.com/l/ljzae" class="btn btn-primary" data-gumroad-single-product="true">
@@ -238,7 +785,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-compose"></div>
+                        <div class="book-cover cover-compose" role="img" aria-label="Jetpack Compose Cookbook (Premium UI &amp; Animations) cover"></div>
                     </div>
                 </div>
                 
@@ -275,7 +822,7 @@
                             <span>One-time purchase / Lifetime updates</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/jetpack-compose-cookbook" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/jetpack-compose-cookbook" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse 2 Samples
                             </a>
                             <a href="https://yogirana.gumroad.com/l/sriav" class="btn btn-primary" data-gumroad-single-product="true">
@@ -291,7 +838,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-design"></div>
+                        <div class="book-cover cover-design" role="img" aria-label="The Ultimate Android System Design &amp; Tech Lead Bundle cover"></div>
                     </div>
                 </div>
                 
@@ -327,7 +874,7 @@
                             <span>One-time purchase / Lifetime updates</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-system-design-playbook" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-system-design-playbook" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Samples
                             </a>
                             <a href="https://yogirana.gumroad.com/l/nnxopw" class="btn btn-primary" data-gumroad-single-product="true">
@@ -343,7 +890,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-performance"></div>
+                        <div class="book-cover cover-performance" role="img" aria-label="Android Performance Optimization &amp; Profiling Playbook cover"></div>
                     </div>
                 </div>
                 
@@ -380,7 +927,7 @@
                             <span>One-time purchase / Lifetime updates</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-performance-playbook" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-performance-playbook" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Samples
                             </a>
                             <a href="https://yogirana.gumroad.com/l/fgscvl" class="btn btn-primary" data-gumroad-single-product="true">
@@ -396,7 +943,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-security"></div>
+                        <div class="book-cover cover-security" role="img" aria-label="Android Security, Hardening &amp; Reverse Engineering Handbook cover"></div>
                     </div>
                 </div>
                 
@@ -433,7 +980,7 @@
                             <span>One-time purchase / Lifetime updates</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-security-playbook" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-security-playbook" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Samples
                             </a>
                             <a href="https://yogirana.gumroad.com/l/lspvc" class="btn btn-primary" data-gumroad-single-product="true">
@@ -449,7 +996,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-compose-canvas"></div>
+                        <div class="book-cover cover-compose-canvas" role="img" aria-label="Jetpack Compose Custom UI Masterclass cover"></div>
                     </div>
                 </div>
                 
@@ -486,7 +1033,7 @@
                             <span>One-time purchase / Lifetime updates</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/jetpack-compose-canvas-blueprint" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/jetpack-compose-canvas-blueprint" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Samples
                             </a>
                             <a href="https://yogirana.gumroad.com/l/arjjrq" class="btn btn-primary" data-gumroad-single-product="true">
@@ -502,7 +1049,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-kotlin-concurrency"></div>
+                        <div class="book-cover cover-kotlin-concurrency" role="img" aria-label="Modern Kotlin &amp; Concurrency: Ultimate Interview Prep Blueprint cover"></div>
                     </div>
                 </div>
                 
@@ -539,7 +1086,7 @@
                             <span>PDFs ($12) or + 2-Hr Audio ($15)</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/modern-kotlin-concurrency-blueprint" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/modern-kotlin-concurrency-blueprint" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Samples
                             </a>
                             <a href="https://yogirana.gumroad.com/l/czrmy" class="btn btn-primary" data-gumroad-single-product="true">
@@ -555,7 +1102,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-compose-prep"></div>
+                        <div class="book-cover cover-compose-prep" role="img" aria-label="Jetpack Compose &amp; UI Architecture: Ultimate Interview Prep Blueprint cover"></div>
                     </div>
                 </div>
                 
@@ -592,7 +1139,7 @@
                             <span>PDFs ($12) or + Audio Companion ($15)</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/jetpack-compose-interview-prep" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/jetpack-compose-interview-prep" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Samples
                             </a>
                             <a href="https://yogirana.gumroad.com/l/mtziu" class="btn btn-primary" data-gumroad-single-product="true">
@@ -608,7 +1155,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-kmp-cookbook"></div>
+                        <div class="book-cover cover-kmp-cookbook" role="img" aria-label="Kotlin Multiplatform &amp; Compose Multiplatform: Premium Developer Cookbook cover"></div>
                     </div>
                 </div>
                 
@@ -645,7 +1192,7 @@
                             <span>PDFs ($5) or + Starter Project Zip ($7)</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/kotlin-multiplatform-cookbook" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/kotlin-multiplatform-cookbook" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Samples
                             </a>
                             <a href="https://yogirana.gumroad.com/l/oeiqh" class="btn btn-primary" data-gumroad-single-product="true">
@@ -661,7 +1208,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-kmp-cheatsheet"></div>
+                        <div class="book-cover cover-kmp-cheatsheet" role="img" aria-label="Kotlin Multiplatform &amp; Concurrency: Developer Cheat Sheet cover"></div>
                     </div>
                 </div>
                 
@@ -698,7 +1245,7 @@
                             <span>Pay what you want ($0+) / PDF download</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/kmp-concurrency-cheatsheet" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/kmp-concurrency-cheatsheet" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Reference
                             </a>
                             <a href="https://yogirana.gumroad.com/l/cddkph" class="btn btn-primary" data-gumroad-single-product="true">
@@ -714,7 +1261,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-compose-performance"></div>
+                        <div class="book-cover cover-compose-performance" role="img" aria-label="Jetpack Compose Performance &amp; Recomposition: Developer Cheat Sheet cover"></div>
                     </div>
                 </div>
                 
@@ -751,7 +1298,7 @@
                             <span>Pay what you want ($0+) / PDF download</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/compose-performance-cheatsheet" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/compose-performance-cheatsheet" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Reference
                             </a>
                             <a href="https://yogirana.gumroad.com/l/ftupd" class="btn btn-primary" data-gumroad-single-product="true">
@@ -767,7 +1314,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-system-design-checklist"></div>
+                        <div class="book-cover cover-system-design-checklist" role="img" aria-label="Android System Design &amp; Architecture: Developer Checklist cover"></div>
                     </div>
                 </div>
                 
@@ -804,7 +1351,7 @@
                             <span>Pay what you want ($0+) / PDF download</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-system-design-checklist" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-system-design-checklist" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Reference
                             </a>
                             <a href="https://yogirana.gumroad.com/l/ohezxb" class="btn btn-primary" data-gumroad-single-product="true">
@@ -820,7 +1367,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-gemini-nano"></div>
+                        <div class="book-cover cover-gemini-nano" role="img" aria-label="Android On-Device AI: Gemini Nano &amp; AI Edge SDK Playbook cover"></div>
                     </div>
                 </div>
                 
@@ -857,7 +1404,7 @@
                             <span>PDF ($5) or + Studio Starter Project ($8)</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-on-device-ai-playbook" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-on-device-ai-playbook" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Samples
                             </a>
                             <a href="https://yogirana.gumroad.com/l/vxtqel" class="btn btn-primary" data-gumroad-single-product="true">
@@ -873,7 +1420,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-screenshot-testing"></div>
+                        <div class="book-cover cover-screenshot-testing" role="img" aria-label="Modern Android Screenshot Testing Playbook cover"></div>
                     </div>
                 </div>
                 
@@ -910,7 +1457,7 @@
                             <span>PDF ($5) or + CI Starter Project ($8)</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-screenshot-testing-playbook" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-screenshot-testing-playbook" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Samples
                             </a>
                             <a href="https://yogirana.gumroad.com/l/screenshot-testing-playbook" class="btn btn-primary" data-gumroad-single-product="true">
@@ -926,7 +1473,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-gradle-cheatsheet"></div>
+                        <div class="book-cover cover-gradle-cheatsheet" role="img" aria-label="Android Gradle Build Speed &amp; Centralized build-logic Cheat Sheet cover"></div>
                     </div>
                 </div>
                 
@@ -963,7 +1510,7 @@
                             <span>Pay what you want ($0+) / PDF download</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-gradle-optimization-cheatsheet" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-gradle-optimization-cheatsheet" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Reference
                             </a>
                             <a href="https://yogirana.gumroad.com/l/gradle-optimization-cheatsheet" class="btn btn-primary" data-gumroad-single-product="true">
@@ -979,7 +1526,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-testing-playbook"></div>
+                        <div class="book-cover cover-testing-playbook" role="img" aria-label="Android &amp; Compose Testing Playbook cover"></div>
                     </div>
                 </div>
 
@@ -1012,7 +1559,7 @@
                             <span>One-time purchase / Lifetime updates</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-testing-playbook" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-testing-playbook" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Free Sample
                             </a>
                             <a href="https://yogirana.gumroad.com/l/android-testing-playbook" class="btn btn-primary" data-gumroad-single-product="true">
@@ -1028,7 +1575,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-adaptive-ui-playbook"></div>
+                        <div class="book-cover cover-adaptive-ui-playbook" role="img" aria-label="Jetpack Compose Adaptive UI &amp; Foldables Playbook cover"></div>
                     </div>
                 </div>
 
@@ -1061,7 +1608,7 @@
                             <span>One-time purchase / Lifetime updates</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-adaptive-ui-playbook" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-adaptive-ui-playbook" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Free Sample
                             </a>
                             <a href="https://yogirana.gumroad.com/l/android-adaptive-ui-playbook" class="btn btn-primary" data-gumroad-single-product="true">
@@ -1077,7 +1624,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-android-system-design-interview-bank"></div>
+                        <div class="book-cover cover-android-system-design-interview-bank" role="img" aria-label="Android System Design Interview Question Bank (2026 Edition) cover"></div>
                     </div>
                 </div>
 
@@ -1114,7 +1661,7 @@
                             <span>One-time purchase / Lifetime updates</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-system-design-interview-bank" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-system-design-interview-bank" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Free Sample
                             </a>
                             <a href="https://yogirana.gumroad.com/l/android-system-design-interview-bank" class="btn btn-primary" data-gumroad-single-product="true">
@@ -1130,7 +1677,7 @@
                 <div class="book-container">
                     <div class="book">
                         <div class="book-spine"></div>
-                        <div class="book-cover cover-android-coding-round-question-bank"></div>
+                        <div class="book-cover cover-android-coding-round-question-bank" role="img" aria-label="Android Coding Round Question Bank (2026 Edition) cover"></div>
                     </div>
                 </div>
 
@@ -1167,7 +1714,7 @@
                             <span>One-time purchase / Lifetime updates</span>
                         </div>
                         <div class="ctas-group">
-                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-coding-round-question-bank" target="_blank" class="btn btn-secondary">
+                            <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-coding-round-question-bank" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                 Browse Free Sample
                             </a>
                             <a href="https://yogirana.gumroad.com/l/android-coding-round-question-bank" class="btn btn-primary" data-gumroad-single-product="true">
@@ -1178,6 +1725,31 @@
                 </div>
             </div>
 
+        </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2 class="faq-title">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <article class="faq-item">
+                    <h3>Are these handbooks updated for 2026 Kotlin, Jetpack Compose, and Android APIs?</h3>
+                    <p>Yes. Every guide targets modern Android engineering stacks—including Kotlin 2.x, Jetpack Compose, Coroutines &amp; Flow, Hilt, Room, Gradle Kotlin DSL, and Material3 Adaptive—and includes lifetime updates on Gumroad.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>Can I preview sample chapters and code before buying?</h3>
+                    <p>Yes. Every paid handbook and question bank has free sample chapters, worked interview answers, and production Kotlin code blueprints hosted publicly on our GitHub repository, plus 4 completely free ($0+) PDF cheat sheets.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>What format are the products delivered in?</h3>
+                    <p>All guides are delivered immediately after checkout as print-ready, ad-free vector PDFs with selectable Kotlin code blocks and diagrams. Selected cookbooks and interview blueprints also include starter project zips or audio study companions.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>Which bundle should I pick: Interview Loop ($15) or Complete Engineer ($19)?</h3>
+                    <p>Pick The Complete Android Interview Loop Bundle ($15) if your immediate goal is passing technical interviews (300 Q&amp;As + 27 Kotlin coding problems + 30 system design prompts). Pick The Complete Android Engineer Bundle ($19) for broader architecture, Compose UI, and performance mastery alongside the 300 Q&amp;As.</p>
+                </article>
+            </div>
         </div>
     </section>
 
@@ -1201,10 +1773,12 @@
                 <p>
                     These handbooks and cookbooks compile my years of industry experience solving complex bugs, passing high-bar technical interviews, and architecting systems. My goal is to write the most concise, code-heavy, and practical guides available for modern Android developers.
                 </p>
-                <a href="https://yadnyesh.vercel.app/" target="_blank" class="author-portfolio-link">View my portfolio & projects <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="display:inline-block; vertical-align:middle; margin-left:4px; transition: transform 0.2s ease;"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                <a href="https://yadnyesh.vercel.app/" target="_blank" rel="noopener noreferrer" class="author-portfolio-link">View my portfolio & projects <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="display:inline-block; vertical-align:middle; margin-left:4px; transition: transform 0.2s ease;"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
             </div>
         </div>
     </section>
+
+    </main>
 
     <!-- Footer -->
     <footer>
@@ -1212,7 +1786,7 @@
             <a href="#" class="logo" style="margin-bottom: 8px;">📱 Android<span>Suite</span></a>
             <p>High-quality digital products to accelerate your Android development career.</p>
             <ul class="footer-links">
-                <li><a href="https://github.com/yogirana5557/android-digital-products" target="_blank">GitHub Monorepo</a></li>
+                <li><a href="https://github.com/yogirana5557/android-digital-products" target="_blank" rel="noopener noreferrer">GitHub Monorepo</a></li>
                 <li><a href="https://yogirana.gumroad.com/">Gumroad Store</a></li>
             </ul>
             <p>&copy; 2026 Yadnyesh Rana. All rights reserved.</p>
