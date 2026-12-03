@@ -102,7 +102,7 @@ header {
     gap: 8px;
 }
 
-.logo span {
+.logo .logo-accent {
     background: linear-gradient(135deg, var(--primary-light) 0%, var(--accent-light) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
