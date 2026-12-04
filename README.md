@@ -1,25 +1,35 @@
-# 📱 AndroidDev Suite - Premium Digital Products
+# 📱 AndroidDev Suite — Open-Source Android Architecture, Compose & Interview Notes
 
 [![Kotlin](https://img.shields.io/badge/Kotlin-1.9+-7F52FF.svg?style=flat&logo=kotlin)](https://kotlinlang.org)
 [![Android](https://img.shields.io/badge/Android-14+-3DDC84.svg?style=flat&logo=android)](https://developer.android.com)
-[![Compose](https://img.shields.io/badge/Jetpack_Compose-Premium-4285F4.svg?style=flat&logo=jetpackcompose)](https://developer.android.com/jetpack/compose)
+[![Compose](https://img.shields.io/badge/Jetpack_Compose-UI-4285F4.svg?style=flat&logo=jetpackcompose)](https://developer.android.com/jetpack/compose)
+[![License: MIT](https://img.shields.io/badge/Free_Notes-MIT-green.svg)](#license--terms)
 
-Welcome to the **AndroidDev Suite** catalog repository. This is an open-source library of production-grade code templates, architectural checklists, and interview guides for Android software engineers. 
+Open-source collection of senior Android study checklists, worked interview Q&As, Kotlin DSA blueprints, Jetpack Compose UI recipes, and mobile system design notes by **Yadnyesh Rana** (11+ years Android engineering).
 
-Here you can access free samples and guides for our premium handbooks covering:
-* **Jetpack Compose UI & Animations**: Collapsible headers, custom Canvas charts, and 60 FPS drawing recipes.
-* **Kotlin Multiplatform (KMP) & Compose Multiplatform**: Shared version catalogs, Ktor networking, Koin DI, and Room caching.
-* **Android System Design & Architecture**: Offline-first apps, Version Catalogs, multi-module setups, and WorkManager syncs.
-* **Android Performance Optimization & Profiling**: Memory leaks detection, custom cache, R8 rule tuning, and Macrobenchmark tests.
-* **Android Security, Hardening & Frida Protection**: Play Integrity verification, root detection, SQLCipher encryption, and Frida scanner.
-* **Android Interview Questions & Study Bank**: 300 curated questions and answers from Junior to Senior level.
+All Markdown checklists and sample chapters in this repository are **MIT-licensed and readable directly on GitHub**. Optional compiled print-ready PDF editions are listed further below for offline study.
 
-> [!TIP]
-> **Support this project!** If you find these checklists, code samples, and reference guides helpful, please drop a ⭐ **Star** on this repository to help other developers discover it!
+* **Interactive Web Catalog:** [android-digital-products.vercel.app](https://android-digital-products.vercel.app/)
+* **Support the Repo:** If these notes save you prep or debugging time, please drop a ⭐ **Star** so other Android engineers can find them.
 
 ---
 
-## 🛍️ Active Products Catalog
+## 📖 Start Here — Free Open-Source Samples & Cheat Sheets (Read on GitHub)
+
+| Topic Area | What's Free in Repo | Direct Link |
+|---|---|---|
+| **Android Interview Q&As** | 30 worked Junior/Mid/Senior Q&As + full syllabus checklist | [Browse Q&A Sample →](./android-interview-question-bank-2026/) |
+| **Android Coding Round (Kotlin DSA)** | `collectLatest` search debounce blueprint + 27-problem index | [Browse Coding Round →](./android-coding-round-question-bank/) |
+| **Android System Design Interviews** | Offline-first Room/WorkManager architecture + 30-prompt index | [Browse System Design →](./android-system-design-interview-bank/) |
+| **Jetpack Compose UI & Canvas** | Recomposition-free animations, custom Canvas & UI recipes | [Compose Cookbook →](./jetpack-compose-cookbook/) · [Canvas →](./jetpack-compose-canvas-blueprint/) |
+| **Compose Performance Cheat Sheet** | Recomposition skipping, stability & draw-phase cheat sheet | [Read Cheat Sheet →](./compose-performance-cheatsheet/) |
+| **KMP & Coroutines Cheat Sheet** | Structured concurrency, `SupervisorJob` & KMP bridge notes | [Read Cheat Sheet →](./kmp-concurrency-cheatsheet/) |
+| **Gradle `build-logic` Cheat Sheet** | Precompiled Kotlin DSL & build speed tuning notes | [Read Cheat Sheet →](./android-gradle-optimization-cheatsheet/) |
+| **Performance, Security & Testing** | Play Integrity verifier, Turbine ViewModel tests, `WindowSizeClass` | [Security →](./android-security-playbook/) · [Testing →](./android-testing-playbook/) · [Perf →](./android-performance-playbook/) · [Adaptive UI →](./android-adaptive-ui-playbook/) |
+
+---
+
+## 📚 Compiled Print-Ready PDF Editions & Bundles (Optional Offline PDFs)
 
 ### 🔥 Flagship Bundle: The Complete Android Engineer Bundle
 
