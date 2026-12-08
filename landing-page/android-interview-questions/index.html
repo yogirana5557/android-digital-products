@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Android Interview Questions &amp; Kotlin Answers (2026 Senior–Junior Sample) — AndroidDev Suite</title>
+    <link rel="icon" type="image/png" href="../logo-mark.png">
+    <meta name="description" content="Worked senior and mid-level Android interview questions and Kotlin answers for 2026: inline/reified generics, Jetpack Compose side-effects, suspend CPS state machines, Job vs SupervisorJob, OkHttp SSL pinning, and SingleLiveEvent alternatives.">
+    <meta name="author" content="Yadnyesh Rana">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#020617">
+    <link rel="canonical" href="https://android-digital-products.vercel.app/android-interview-questions/">
+
+    <meta property="og:site_name" content="AndroidDev Suite">
+    <meta property="og:title" content="Android Interview Questions &amp; Kotlin Answers (2026 Sample)">
+    <meta property="og:description" content="6 worked senior/mid Android interview Q&amp;As with production Kotlin code plus the 9-chapter, 300-question preparation syllabus.">
+    <meta property="og:url" content="https://android-digital-products.vercel.app/android-interview-questions/">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://android-digital-products.vercel.app/previews/ljzae_hero.png">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="720">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Android Interview Questions &amp; Kotlin Answers (2026 Sample)">
+    <meta name="twitter:description" content="Worked Kotlin, Compose, Coroutines, and OkHttp SSL Pinning interview answers from the 99-page 2026 Question Bank.">
+    <meta name="twitter:image" content="https://android-digital-products.vercel.app/previews/ljzae_hero.png">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Catalog", "item": "https://android-digital-products.vercel.app/"},
+        {"@type": "ListItem", "position": 2, "name": "Android Interview Questions (2026)", "item": "https://android-digital-products.vercel.app/android-interview-questions/"}
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "Android Interview Questions & Production Kotlin Answers (2026 Sample)",
+      "description": "Worked Android interview questions covering inline reified generics, Compose side-effects, CPS suspend functions, SupervisorJob, SingleLiveEvent alternatives, and OkHttp SSL pinning.",
+      "author": {"@type": "Person", "name": "Yadnyesh Rana", "url": "https://yadnyesh.vercel.app/"},
+      "publisher": {"@type": "Organization", "name": "AndroidDev Suite"},
+      "mainEntityOfPage": "https://android-digital-products.vercel.app/android-interview-questions/",
+      "image": "https://android-digital-products.vercel.app/previews/ljzae_hero.png"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are inline functions and reified type parameters in Kotlin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Inline functions copy bytecode directly to the call site to avoid lambda wrapper allocation overhead. Marking a generic parameter as reified inside an inline function preserves the runtime type so checks like `value is T` work without passing a Class reference."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do suspend functions work under the hood in Kotlin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Kotlin compiler transforms suspend functions using Continuation-Passing Style (CPS) into a state machine that accepts an extra Continuation parameter and returns COROUTINE_SUSPENDED when paused, resuming via resumeWith() when async work finishes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between Job and SupervisorJob in Kotlin Coroutines?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With a regular Job, an uncaught child failure cancels the parent job and all sibling coroutines. With a SupervisorJob, a child failure does not cancel siblings or the supervisor itself."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+
+    <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+    <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+    <div class="bg-glow-1"></div>
+    <div class="bg-glow-2"></div>
+
+    <header>
+        <div class="container nav-container">
+            <a href="/" class="logo"><img src="../logo-mark.png" alt="" width="30" height="30" style="display:block; object-fit:contain;"><span>AndroidDev <span class="logo-accent">Suite</span></span></a>
+            <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+            <ul class="nav-links" id="primary-nav">
+                <li><a href="/">All 21 Handbooks</a></li>
+                <li><a href="/android-coding-round/">Coding Round</a></li>
+                <li><a href="/android-system-design/">System Design</a></li>
+                <li><a href="https://yogirana.gumroad.com/l/android-interview-loop-bundle" class="btn-nav" data-gumroad-single-product="true">Get Loop Bundle ($15)</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="guide-main">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="/">Home</a> <span>/</span>
+                <a href="/#catalog">Interview Prep</a> <span>/</span>
+                <span>Android Interview Questions (2026)</span>
+            </nav>
+
+            <section class="guide-hero">
+                <div>
+                    <div class="product-badge-row">
+                        <span class="product-badge badge-active">Free Sample</span>
+                        <span class="product-badge badge-hot">99 Pages · 300 Q&amp;As</span>
+                    </div>
+                    <h1>Android Interview Questions &amp; Kotlin Answers (2026)</h1>
+                    <p>Worked Junior-to-Senior Q&amp;As covering Kotlin bytecode internals, Jetpack Compose side-effects, Coroutines CPS state machines, Hilt, OkHttp SSL pinning, and architecture — sampled directly from the 99-page PDF Question Bank.</p>
+                    <div class="ctas-group" style="flex-wrap: wrap;">
+                        <a href="https://yogirana.gumroad.com/l/ljzae" class="btn btn-primary" data-gumroad-single-product="true">Buy Question Bank ($7)</a>
+                        <a href="https://yogirana.gumroad.com/l/android-interview-loop-bundle" class="btn btn-secondary" data-gumroad-single-product="true">Full 3-Round Loop Bundle ($15)</a>
+                    </div>
+                </div>
+                <div>
+                    <img src="../previews/ljzae_spread.png" alt="Unedited sample pages from the Android Interview Question Bank PDF" class="guide-preview-img">
+                    <div class="guide-preview-caption">Unedited pages from the 99-page Question Bank PDF</div>
+                </div>
+            </section>
+
+            <section class="guide-section">
+                <h2>6 Worked Sample Questions (With Kotlin Code)</h2>
+
+                <article class="guide-card">
+                    <div class="guide-card-head">
+                        <span class="badge-chip">Q-8 · Kotlin &amp; Core Java · Senior</span>
+                    </div>
+                    <h3 class="guide-q-title">What are inline functions and reified type parameters in Kotlin?</h3>
+                    <ul>
+                        <li><strong>Inline functions:</strong> Copy the function bytecode directly into the call site rather than generating an anonymous wrapper class/object for each passed lambda, avoiding heap allocations on hot paths.</li>
+                        <li><strong>Reified type parameters:</strong> Because JVM generics are erased at runtime, you normally cannot run <code class="inline-code">value is T</code> or read <code class="inline-code">T::class</code> inside a generic function. Marking <code class="inline-code">T</code> as <code class="inline-code">reified</code> inside an <code class="inline-code">inline</code> function inlines the concrete type at every call site.</li>
+                    </ul>
+                    <pre class="code-block"><code>inline fun &lt;reified T&gt; checkType(value: Any) {
+    if (value is T) {
+        println("Value matches ${T::class.simpleName}!")
+    }
+}</code></pre>
+                </article>
+
+                <article class="guide-card">
+                    <div class="guide-card-head">
+                        <span class="badge-chip">Q-116 · Jetpack Compose · Senior</span>
+                    </div>
+                    <h3 class="guide-q-title">What are Side-Effects in Compose? Compare LaunchedEffect, DisposableEffect, and SideEffect.</h3>
+                    <p>Side-effects are operations that escape the scope of a composable function (network calls, analytics logging, listener registration) so they don't run uncontrollably on every recomposition.</p>
+                    <ul>
+                        <li><code class="inline-code">LaunchedEffect(key)</code>: Runs a <code class="inline-code">suspend</code> block inside a composition-bound coroutine scope. Launches on initial composition, cancels and restarts whenever its key changes, and cancels automatically on leave.</li>
+                        <li><code class="inline-code">DisposableEffect(key)</code>: Used for lifecycle/listener cleanup. Requires an <code class="inline-code">onDispose { ... }</code> block that runs before restart or when leaving composition.</li>
+                        <li><code class="inline-code">SideEffect</code>: Executes a non-suspending block after <strong>every successful recomposition</strong> to publish Compose state to non-Compose objects (such as analytics properties or status-bar controllers).</li>
+                    </ul>
+                </article>
+
+                <article class="guide-card">
+                    <div class="guide-card-head">
+                        <span class="badge-chip">Q-132 · Coroutines Internals · Mid</span>
+                    </div>
+                    <h3 class="guide-q-title">How do suspend functions work under the hood in Kotlin?</h3>
+                    <p>Suspend functions are compiled using <strong>CPS (Continuation-Passing Style)</strong> transformation. The compiler adds a hidden <code class="inline-code">Continuation&lt;T&gt;</code> parameter and rewrites the function body into a label-switched state machine.</p>
+                    <p>When execution reaches a suspension point, it returns <code class="inline-code">COROUTINE_SUSPENDED</code> so the underlying thread is freed immediately instead of blocking. When the async operation completes, <code class="inline-code">continuation.resumeWith(result)</code> jumps directly back to the next state label with saved local variables restored.</p>
+                </article>
+
+                <article class="guide-card">
+                    <div class="guide-card-head">
+                        <span class="badge-chip">Q-135 · Coroutines Structured Concurrency · Senior</span>
+                    </div>
+                    <h3 class="guide-q-title">Explain Job vs SupervisorJob in Kotlin Coroutines.</h3>
+                    <ul>
+                        <li><code class="inline-code">Job</code>: Any uncaught child coroutine failure cancels the parent <code class="inline-code">Job</code>, which automatically cancels every sibling coroutine in that scope. Good when partial work makes no sense (e.g., dependent parallel API calls for one screen).</li>
+                        <li><code class="inline-code">SupervisorJob</code>: One child failure does <strong>not</strong> cancel siblings or the parent supervisor, allowing independent tasks (e.g., <code class="inline-code">viewModelScope</code> or independent UI widgets) to fail and recover locally.</li>
+                    </ul>
+                </article>
+
+                <article class="guide-card">
+                    <div class="guide-card-head">
+                        <span class="badge-chip">Q-66 · Jetpack Architecture · Senior</span>
+                    </div>
+                    <h3 class="guide-q-title">Explain the SingleLiveEvent pattern and its modern alternatives.</h3>
+                    <p><code class="inline-code">SingleLiveEvent</code> is a custom <code class="inline-code">LiveData</code> subclass used to emit one-time UI events (Snackbars, navigation events) so they aren't replayed on screen rotation.</p>
+                    <p>In modern ViewModel + Compose architecture, prefer exposing events via a buffered Kotlin <code class="inline-code">Channel</code> exposed as <code class="inline-code">receiveAsFlow()</code> (or modeling the event explicitly inside immutable UI state with an acknowledged ID callback so no event is dropped if dispatched during <code class="inline-code">STOPPED</code>).</p>
+                </article>
+
+                <article class="guide-card">
+                    <div class="guide-card-head">
+                        <span class="badge-chip">Q-194 · Networking &amp; Security · Senior</span>
+                    </div>
+                    <h3 class="guide-q-title">What is SSL Pinning, and how is it implemented in OkHttp?</h3>
+                    <p><strong>SSL Pinning</strong> defends against Man-in-the-Middle (MITM) attacks even with compromised root CAs by validating the server's public key SPKI hash against pinned SHA-256 hashes shipped in the app.</p>
+                    <pre class="code-block"><code>val pinner = CertificatePinner.Builder()
+    .add("api.example.com", "sha256/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=")
+    .add("api.example.com", "sha256/BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB=") // backup pin
+    .build()
+
+val client = OkHttpClient.Builder()
+    .certificatePinner(pinner)
+    .build()</code></pre>
+                </article>
+            </section>
+
+            <section class="guide-section">
+                <h2>What All 9 Chapters Cover (300 Questions Total)</h2>
+                <div class="syllabus-grid">
+                    <div class="syllabus-card">
+                        <h3>01. Kotlin Core &amp; Java Interop</h3>
+                        <ul><li>val/var, companions, inline/reified, variance (in/out), delegation, JVM interop</li></ul>
+                    </div>
+                    <div class="syllabus-card">
+                        <h3>02. Android Basics &amp; Lifecycles</h3>
+                        <ul><li>4 app components, config changes, launch modes, process death, Services vs WorkManager</li></ul>
+                    </div>
+                    <div class="syllabus-card">
+                        <h3>03. Jetpack &amp; Architecture</h3>
+                        <ul><li>ViewModel state, Room migrations, Navigation, StateFlow vs LiveData, Paging 3</li></ul>
+                    </div>
+                    <div class="syllabus-card">
+                        <h3>04. Jetpack Compose &amp; State</h3>
+                        <ul><li>Recomposition loops, state hoisting, SideEffects, stability annotations, custom layouts</li></ul>
+                    </div>
+                    <div class="syllabus-card">
+                        <h3>05. Coroutines &amp; Flow</h3>
+                        <ul><li>CPS state machines, Job vs SupervisorJob, SharedFlow vs StateFlow, cancellation rules</li></ul>
+                    </div>
+                    <div class="syllabus-card">
+                        <h3>06. Dependency Injection (Hilt / Dagger)</h3>
+                        <ul><li>@HiltAndroidApp, component hierarchy, custom scopes, constructor vs field injection</li></ul>
+                    </div>
+                    <div class="syllabus-card">
+                        <h3>07. Networking &amp; Security</h3>
+                        <ul><li>Retrofit converters, OkHttp App vs Network Interceptors, SSL pinning, Kotlin Serialization</li></ul>
+                    </div>
+                    <div class="syllabus-card">
+                        <h3>08. Memory &amp; Performance</h3>
+                        <ul><li>LeakCanary, GC roots, Baseline Profiles, Systrace/Perfetto, R8/ProGuard shrinking</li></ul>
+                    </div>
+                    <div class="syllabus-card">
+                        <h3>09. Testing &amp; CI</h3>
+                        <ul><li>Unit vs instrumented tests, MockK/Turbine, Robolectric, Compose semantics testing</li></ul>
+                    </div>
+                </div>
+                <p style="margin-top: 16px; color: var(--text-muted); font-size: 14px;">
+                    Want to read 24 more free Q&amp;As in Markdown? <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-interview-question-bank-2026" target="_blank" rel="noopener noreferrer" style="color: var(--accent-light);">Browse all 30 free GitHub samples &rarr;</a>
+                </p>
+            </section>
+
+            <section class="bundle-cta-box">
+                <div>
+                    <h2>Preparing for the Entire Android Interview Loop?</h2>
+                    <p>Save $7 (32% off) with <strong>The Complete Android Interview Loop Bundle ($15)</strong> — all 300 Q&amp;As (99 pp) + 27 Kotlin Coding Round DSA problems (26 pp) + 30 System Design prompts &amp; 5 mock walkthroughs (47 pp).</p>
+                </div>
+                <div class="ctas-group">
+                    <a href="https://yogirana.gumroad.com/l/ljzae" class="btn btn-secondary" data-gumroad-single-product="true">This Book Only ($7)</a>
+                    <a href="https://yogirana.gumroad.com/l/android-interview-loop-bundle" class="btn btn-primary" data-gumroad-single-product="true">Get 3-Book Bundle ($15)</a>
+                </div>
+            </section>
+
+            <section class="guide-section">
+                <h2>Next Round Prep</h2>
+                <div class="cross-links">
+                    <a href="/android-coding-round/" class="cross-link-card">
+                        <strong>Android Coding Round (Kotlin DSA) &rarr;</strong>
+                        <span>Free worked debounce + collectLatest interview blueprint &amp; 27-problem index</span>
+                    </a>
+                    <a href="/android-system-design/" class="cross-link-card">
+                        <strong>Android System Design Interviews &rarr;</strong>
+                        <span>Free offline-first Room + WorkManager architecture &amp; 30-prompt index</span>
+                    </a>
+                    <a href="/" class="cross-link-card">
+                        <strong>All 21 AndroidDev Suite Handbooks &rarr;</strong>
+                        <span>Explore Compose cookbooks, KMP, Security &amp; 4 free cheat sheets</span>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <a href="/" class="logo" style="margin-bottom: 8px;"><img src="../logo-mark.png" alt="" width="28" height="28" style="display:block; object-fit:contain;"><span>AndroidDev <span class="logo-accent">Suite</span></span></a>
+            <p>&copy; 2026 Yadnyesh Rana. Print-ready Android engineering handbooks.</p>
+        </div>
+    </footer>
+
+    <script src="/attribution.js" data-default-campaign="seo_interview_qa"></script>
+    <script src="https://gumroad.com/js/embed.js"></script>
+    <script>
+        (function () {
+            const navToggle = document.getElementById('nav-toggle');
+            const primaryNav = document.getElementById('primary-nav');
+            if (navToggle && primaryNav) {
+                navToggle.addEventListener('click', () => {
+                    const open = primaryNav.classList.toggle('is-open');
+                    navToggle.setAttribute('aria-expanded', String(open));
+                });
+            }
+        })();
+    </script>
+</body>
+</html>

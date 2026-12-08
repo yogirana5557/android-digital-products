@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Android System Design Interview Questions &amp; Offline-First Kotlin Architecture (2026) — AndroidDev Suite</title>
+    <link rel="icon" type="image/png" href="../logo-mark.png">
+    <meta name="description" content="Android-specific system design interview guide for 2026: worked Offline-First Room + WorkManager architecture, Network-Bound Resource, WebSocket chat, Instagram feed &amp; WhatsApp mock walkthroughs.">
+    <meta name="author" content="Yadnyesh Rana">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#020617">
+    <link rel="canonical" href="https://android-digital-products.vercel.app/android-system-design/">
+
+    <meta property="og:site_name" content="AndroidDev Suite">
+    <meta property="og:title" content="Android System Design Interview Guide: Offline-First Architecture &amp; 30 Prompts">
+    <meta property="og:description" content="Worked Kotlin Room + WorkManager offline-first sync architecture, senior trade-offs, and the 30-prompt Android system design checklist.">
+    <meta property="og:url" content="https://android-digital-products.vercel.app/android-system-design/">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://android-digital-products.vercel.app/previews/vxaskl_hero.png">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="720">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Android System Design Interview Questions &amp; Kotlin Blueprints (2026)">
+    <meta name="twitter:description" content="30 Kotlin/Android system design prompts including offline-first sync, image caching, real-time chat &amp; 5 mock walkthroughs.">
+    <meta name="twitter:image" content="https://android-digital-products.vercel.app/previews/vxaskl_hero.png">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Catalog", "item": "https://android-digital-products.vercel.app/"},
+        {"@type": "ListItem", "position": 2, "name": "Android System Design Interview", "item": "https://android-digital-products.vercel.app/android-system-design/"}
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "Android System Design Interview: Offline-First Architecture &amp; 30 Prompts (2026)",
+      "description": "Worked Kotlin + Room + WorkManager system design walkthrough and senior trade-off analysis for mobile system design interviews.",
+      "author": {"@type": "Person", "name": "Yadnyesh Rana", "url": "https://yadnyesh.vercel.app/"},
+      "publisher": {"@type": "Organization", "name": "AndroidDev Suite"},
+      "mainEntityOfPage": "https://android-digital-products.vercel.app/android-system-design/",
+      "image": "https://android-digital-products.vercel.app/previews/vxaskl_hero.png"
+    }
+  ]
+}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+
+    <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+    <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+    <div class="bg-glow-1"></div>
+    <div class="bg-glow-2"></div>
+
+    <header>
+        <div class="container nav-container">
+            <a href="/" class="logo"><img src="../logo-mark.png" alt="" width="30" height="30" style="display:block; object-fit:contain;"><span>AndroidDev <span class="logo-accent">Suite</span></span></a>
+            <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+            <ul class="nav-links" id="primary-nav">
+                <li><a href="/">All 21 Handbooks</a></li>
+                <li><a href="/android-interview-questions/">Interview Q&amp;As</a></li>
+                <li><a href="/android-coding-round/">Coding Round</a></li>
+                <li><a href="https://yogirana.gumroad.com/l/android-interview-loop-bundle" class="btn-nav" data-gumroad-single-product="true">Get Loop Bundle ($15)</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="guide-main">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+                <a href="/">Home</a> <span>/</span>
+                <a href="/#catalog">Interview Prep</a> <span>/</span>
+                <span>Android System Design Interview</span>
+            </nav>
+
+            <section class="guide-hero">
+                <div>
+                    <div class="product-badge-row">
+                        <span class="product-badge badge-active">Worked Sample</span>
+                        <span class="product-badge badge-hot">47 Pages · 30 Prompts</span>
+                    </div>
+                    <h1>Android System Design Interviews &amp; Offline-First Kotlin Architecture</h1>
+                    <p>Most system design prep is written for backend microservices or generic mobile theory. Below is a full Kotlin/Android architectural walkthrough — Room as Single Source of Truth, WorkManager constraints, and trade-offs senior interviewers probe next.</p>
+                    <div class="ctas-group" style="flex-wrap: wrap;">
+                        <a href="https://yogirana.gumroad.com/l/android-system-design-interview-bank" class="btn btn-primary" data-gumroad-single-product="true">Buy System Design Bank ($8)</a>
+                        <a href="https://yogirana.gumroad.com/l/ohezxb" class="btn btn-secondary" data-gumroad-single-product="true">Free 12-Page Checklist ($0+)</a>
+                    </div>
+                </div>
+                <div>
+                    <img src="../previews/vxaskl_spread.png" alt="Unedited sample pages from the Android System Design Interview Question Bank PDF" class="guide-preview-img">
+                    <div class="guide-preview-caption">Actual pages from the 47-page System Design Bank PDF</div>
+                </div>
+            </section>
+
+            <section class="guide-section">
+                <h2>Worked Sample: Topic 1 — Offline-First Note-Taking App (Google Keep Style)</h2>
+                <article class="guide-card">
+                    <div class="guide-card-head">
+                        <span class="badge-chip">Chapter 1 · Offline-First &amp; Data Sync Architecture</span>
+                    </div>
+                    <h3 class="guide-q-title">The Prompt &amp; What Signal Interviewers Look For</h3>
+                    <p><em>"Design the data layer for a note-taking app. Notes must be readable and editable offline, and changes must sync across devices once connectivity returns."</em></p>
+                    <p style="margin-top: 10px;">Candidates who treat the network API as primary immediately break on the very first follow-up ("what happens when the user edits a note on a plane?"). Strong senior answers establish four clear boundaries:</p>
+                    <ul>
+                        <li><strong>Local Room DB is the single source of truth:</strong> UI observes <code class="inline-code">Flow&lt;List&lt;Note&gt;&gt;</code> directly from Room. Network pushes data into Room; UI never blocks on HTTP.</li>
+                        <li><strong>Local-first writes with dirty tracking:</strong> Edits commit immediately to SQLite with <code class="inline-code">dirty = true</code> (or an ordered <code class="inline-code">PendingOperation</code> mutation log).</li>
+                        <li><strong>Process-death-safe sync via WorkManager:</strong> <code class="inline-code">SyncWorker</code> triggers on <code class="inline-code">NetworkType.CONNECTED</code>, flushes dirty records, pulls remote deltas, and reconciles timestamps.</li>
+                        <li><strong>Soft deletes (<code class="inline-code">deleted = true</code>):</strong> Prevents a hard local delete from racing a still-pending remote update and resurrecting a deleted note on the next pull.</li>
+                    </ul>
+
+                    <pre class="code-block"><code>@Entity
+data class NoteEntity(
+    @PrimaryKey val id: String,
+    val title: String,
+    val body: String,
+    val updatedAt: Long,
+    val dirty: Boolean = false,
+    val deleted: Boolean = false
+)
+
+class NoteRepository(
+    private val dao: NoteDao,
+    private val api: NoteApi,
+    private val workManager: WorkManager
+) {
+    fun observeNotes(): Flow&lt;List&lt;Note&gt;&gt; =
+        dao.observeActive().map { entities -&gt; entities.map { it.toDomain() } }
+
+    suspend fun saveNote(note: Note) {
+        dao.upsert(note.toEntity(dirty = true))
+        enqueueSync()
+    }
+
+    suspend fun deleteNote(id: String) {
+        dao.markDeleted(id, dirty = true)
+        enqueueSync()
+    }
+
+    private fun enqueueSync() {
+        val request = OneTimeWorkRequestBuilder&lt;SyncWorker&gt;()
+            .setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build())
+            .build()
+        workManager.enqueueUniqueWork("note-sync", ExistingWorkPolicy.KEEP, request)
+    }
+}</code></pre>
+
+                    <div class="followup-box">
+                        <strong>Senior Follow-Up Trade-Off:</strong> A <code class="inline-code">dirty</code> boolean works for last-write-wins note bodies, but loses mutation causality for counters or ordered lists — naming when to swap to an append-only <code class="inline-code">PendingOperation</code> queue (Topic 2 in the full bank) is where L5/L6 signals come from.
+                    </div>
+                </article>
+            </section>
+
+            <section class="guide-section">
+                <h2>Full 6-Chapter Syllabus (30 Prompts + 5 Mock Walkthroughs)</h2>
+                <div class="syllabus-grid">
+                    <div class="syllabus-card">
+                        <h3>1. Offline-First &amp; Sync</h3>
+                        <ul>
+                            <li>Google Keep offline notes · Conflict resolution engines</li>
+                            <li>Single Source of Truth repos · Doze/process-death sync</li>
+                            <li>Multi-device cross-platform sync consistency</li>
+                        </ul>
+                    </div>
+                    <div class="syllabus-card">
+                        <h3>2. Caching &amp; Feeds</h3>
+                        <ul>
+                            <li>Instagram-style image pipeline · Network-Bound Resource</li>
+                            <li>Two-tier Disk+Memory cache · Cache invalidation</li>
+                            <li>Infinite scroll pre-fetching &amp; Paging 3</li>
+                        </ul>
+                    </div>
+                    <div class="syllabus-card">
+                        <h3>3. Real-Time Systems</h3>
+                        <ul>
+                            <li>WebSocket chat app · Live Uber-style tracking</li>
+                            <li>FCM push delivery dedup · Collaborative doc editing</li>
+                            <li>Live streaming analytics dashboards</li>
+                        </ul>
+                    </div>
+                    <div class="syllabus-card">
+                        <h3>4. App Architecture at Scale</h3>
+                        <ul>
+                            <li>50+ engineer multi-module graphs · Complex Compose UDF</li>
+                            <li>Deep-linked multi-flow navigation · Feature flags</li>
+                            <li>Large-scale DI scoping boundaries</li>
+                        </ul>
+                    </div>
+                    <div class="syllabus-card">
+                        <h3>5. Mobile Constraints</h3>
+                        <ul>
+                            <li>Low-end/low-RAM survival · Battery-safe location</li>
+                            <li>Metered network sync · Crash-safe checkout queue</li>
+                            <li>Automatic low-storage cache eviction</li>
+                        </ul>
+                    </div>
+                    <div class="syllabus-card">
+                        <h3>6. Five Full Mock Walkthroughs</h3>
+                        <ul>
+                            <li>Instagram Feed · WhatsApp Messaging</li>
+                            <li>Dropbox File Sync · Uber Live Tracking</li>
+                            <li>Spotify Offline Downloads</li>
+                        </ul>
+                    </div>
+                </div>
+                <p style="margin-top: 16px; color: var(--text-muted); font-size: 14px;">
+                    View the 30-prompt study checklist on <a href="https://github.com/yogirana5557/android-digital-products/tree/main/android-system-design-interview-bank" target="_blank" rel="noopener noreferrer" style="color: var(--accent-light);">GitHub &rarr;</a>
+                </p>
+            </section>
+
+            <section class="bundle-cta-box">
+                <div>
+                    <h2>Want All 30 System Design Prompts + Both Interview Banks?</h2>
+                    <p>Grab <strong>The Complete Android Interview Loop Bundle ($15 — Save $7 / 32% Off)</strong> for all 3 rounds: 300 Q&amp;As + 27 Kotlin Coding Problems + 30 System Design Prompts (172 pages total).</p>
+                </div>
+                <div class="ctas-group">
+                    <a href="https://yogirana.gumroad.com/l/android-system-design-interview-bank" class="btn btn-secondary" data-gumroad-single-product="true">System Design Only ($8)</a>
+                    <a href="https://yogirana.gumroad.com/l/android-interview-loop-bundle" class="btn btn-primary" data-gumroad-single-product="true">Get 3-Book Bundle ($15)</a>
+                </div>
+            </section>
+
+            <section class="guide-section">
+                <h2>Explore the Other Interview Rounds</h2>
+                <div class="cross-links">
+                    <a href="/android-interview-questions/" class="cross-link-card">
+                        <strong>300 Android Interview Q&amp;As &rarr;</strong>
+                        <span>Free Kotlin, Jetpack Compose, Coroutines &amp; OkHttp SSL pinning answers</span>
+                    </a>
+                    <a href="/android-coding-round/" class="cross-link-card">
+                        <strong>Android Coding Round (Kotlin DSA) &rarr;</strong>
+                        <span>Free worked debounce + collectLatest interview blueprint &amp; 27-problem index</span>
+                    </a>
+                    <a href="/" class="cross-link-card">
+                        <strong>All 21 AndroidDev Suite Handbooks &rarr;</strong>
+                        <span>Browse Compose cookbooks, KMP, Performance &amp; 4 free cheat sheets</span>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <a href="/" class="logo" style="margin-bottom: 8px;"><img src="../logo-mark.png" alt="" width="28" height="28" style="display:block; object-fit:contain;"><span>AndroidDev <span class="logo-accent">Suite</span></span></a>
+            <p>&copy; 2026 Yadnyesh Rana. Print-ready Android engineering handbooks.</p>
+        </div>
+    </footer>
+
+    <script src="/attribution.js" data-default-campaign="seo_system_design"></script>
+    <script src="https://gumroad.com/js/embed.js"></script>
+    <script>
+        (function () {
+            const navToggle = document.getElementById('nav-toggle');
+            const primaryNav = document.getElementById('primary-nav');
+            if (navToggle && primaryNav) {
+                navToggle.addEventListener('click', () => {
+                    const open = primaryNav.classList.toggle('is-open');
+                    navToggle.setAttribute('aria-expanded', String(open));
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
