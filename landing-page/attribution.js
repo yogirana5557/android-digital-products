@@ -2,11 +2,13 @@
     function inferSourceFromReferrer(ref) {
         if (!ref) return { source: 'landing_direct', medium: 'site' };
         try {
-            const host = new URL(ref).hostname.replace(/^www\./, '').toLowerCase();
+            const parsed = new URL(ref);
+            const rawHost = (parsed.hostname || parsed.pathname.replace(/^\/+/, '').split('/')[0] || '').toLowerCase();
+            const host = rawHost.replace(/^www\./, '').replace(/^m\./, '');
             if (!host || host === location.hostname.toLowerCase()) {
                 return { source: 'landing_direct', medium: 'site' };
             }
-            if (host === 'reddit.com' || host.endsWith('.reddit.com') || host === 'redd.it') {
+            if (host === 'reddit.com' || host.endsWith('.reddit.com') || host === 'redd.it' || host.includes('com.reddit')) {
                 return { source: 'reddit', medium: 'social' };
             }
             if (host.startsWith('google.') || host.includes('.google.')) {
@@ -18,8 +20,11 @@
             if (host === 'duckduckgo.com') {
                 return { source: 'duckduckgo', medium: 'organic' };
             }
-            if (host === 'linkedin.com' || host.endsWith('.linkedin.com') || host === 'lnkd.in') {
+            if (host === 'linkedin.com' || host.endsWith('.linkedin.com') || host === 'lnkd.in' || host.includes('linkedin')) {
                 return { source: 'linkedin', medium: 'social' };
+            }
+            if (host === 'facebook.com' || host.endsWith('.facebook.com') || host === 'fb.com' || host.includes('facebook')) {
+                return { source: 'facebook', medium: 'social' };
             }
             if (host === 'github.com' || host.endsWith('.github.io')) {
                 return { source: 'github', medium: 'referral' };
