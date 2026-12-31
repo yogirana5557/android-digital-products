@@ -25,6 +25,7 @@ All Markdown checklists and sample chapters in this repository are **MIT-license
 | **Compose Performance Cheat Sheet** | Recomposition skipping, stability & draw-phase cheat sheet | [Read Cheat Sheet →](./compose-performance-cheatsheet/) |
 | **KMP & Coroutines Cheat Sheet** | Structured concurrency, `SupervisorJob` & KMP bridge notes | [Read Cheat Sheet →](./kmp-concurrency-cheatsheet/) |
 | **Gradle `build-logic` Cheat Sheet** | Precompiled Kotlin DSL & build speed tuning notes | [Read Cheat Sheet →](./android-gradle-optimization-cheatsheet/) |
+| **Android & KMP AI Agent Kit (2027)** | Free `CLAUDE.md` Compose rules + Navigation 3 `.mdc` guardrail sample | [Browse AI Agent Kit →](./android-ai-agent-kit/) |
 | **Performance, Security & Testing** | Play Integrity verifier, Turbine ViewModel tests, `WindowSizeClass` | [Security →](./android-security-playbook/) · [Testing →](./android-testing-playbook/) · [Perf →](./android-performance-playbook/) · [Adaptive UI →](./android-adaptive-ui-playbook/) |
 
 ---
@@ -370,6 +371,21 @@ Access 27 problems across 7 chapters:
 #### 🚀 Instant Action:
 * [👉 **Get the PDF on Gumroad ($7)**](https://yogirana.gumroad.com/l/android-coding-round-question-bank) *(Includes print-ready PDF and lifetime updates)*
 * [📖 **Browse Free Sample Question**](./android-coding-round-question-bank/) *(Read the full Debounce-a-Search-API-Call question right here on GitHub)*
+
+---
+
+### 20. Android & KMP AI Agent Starter Kit (Claude Code, Cursor & Nav3 — 2027)
+
+Generic AI coding rule packs assume flat web repos — drop them into Android or KMP and agents guess Gradle tasks, hallucinate legacy `NavController` routes over **Navigation 3 (`Nav3`)**, use unsafe `.collectAsState()`, or touch `*.keystore` secrets.
+
+This drop-in configuration kit (`android-ai-agent-kit.zip` + 17-page Playbook PDF) tunes **Claude Code, Cursor, Antigravity, Codex CLI, and Gemini CLI** specifically for **Kotlin 2.3, Jetpack Compose, Navigation 3, KMP, Room Outbox, and Android 17 (API 37)**:
+* **3 `CLAUDE.md` Templates + `AGENTS.md`**: Single-Module Compose, Multi-Module Clean Architecture, and KMP/CMP (`commonMain` + iOS linker guards).
+* **6 Glob-Scoped `.cursor/rules/*.mdc` Files**: Coroutines/K2, Compose Stability, Navigation 3 (`SnapshotStateList` + `NavDisplay`), Room Offline Outbox, Android 17 (16 KB page alignment / `ACCESS_LOCAL_NETWORK`), and `libs.versions.toml` Gradle safety.
+* **`.claude/settings.json` + Safety Hooks + 5 Slash Commands + MCP Stack**: Denies `.jks`/`.keystore`/`.env` reads and gives repeatable `/plan-feature`, `/migrate-nav2-to-nav3`, `/fix-gradle-error`, `/review-coroutines`, and `/android17-audit` commands.
+
+#### 🚀 Instant Action:
+* [👉 **Get the ZIP + PDF Kit on Gumroad ($12)**](https://yogirana.gumroad.com/l/android-ai-agent-kit) *(Includes 20 copy-paste files, 17-page illustrated PDF, and lifetime updates)*
+* [📖 **Browse Free Starter Templates**](./android-ai-agent-kit/) *(Read the free Single-Module `CLAUDE.md` and Navigation 3 `.mdc` samples right here on GitHub)*
 
 ---
 
